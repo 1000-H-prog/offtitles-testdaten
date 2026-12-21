@@ -9,7 +9,10 @@ OFFtitles nutzt ihn für den Jedermann-Test („Rechner prüfen“).
 - **Aufnahme:** *Jedermann*, Odyssee Theater Wien, 2006, Regie Wolfgang Peter, aufgenommen von Philipp Esselbach
   (Esselbach Internet Solutions / Odyssee Theater): https://archive.org/details/jedermann_2006
   Lizenz: CC BY-NC-ND 2.5 (https://creativecommons.org/licenses/by-nc-nd/2.5/).
-  **Der Ton liegt nicht in diesem Repository.** OFFtitles lädt ihn beim ersten Test von archive.org.
+- **Ton:** `jedermann_teil1.flac` ist die Tonspur aus dem Video von Teil 1 dieser Aufnahme
+  (`jedermann_2006_xvid1080p_1_512kb.mp4`), **unverändert bis auf das Format**: nur die Tonspur, 16 kHz mono, FLAC.
+  Nicht geschnitten, nicht gekürzt, nichts hinzugefügt. Gleiche Lizenz wie die Aufnahme (CC BY-NC-ND 2.5).
+  OFFtitles lädt ihn beim ersten Test von hier.
 - **Text:** Wiedergabe der Inszenierung aus dieser Aufnahme, auf Grundlage des gemeinfreien Originals
   von Hugo von Hofmannsthal, *Jedermann. Das Spiel vom Sterben des reichen Mannes* (1911),
   Project Gutenberg Nr. 28949: https://www.gutenberg.org/ebooks/28949

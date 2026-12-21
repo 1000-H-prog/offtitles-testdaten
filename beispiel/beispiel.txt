@@ -1,0 +1,35 @@
+# Beispielskript für OFFtitles. Urheber: OFFtitles-Projekt (1000-H-prog), Lizenz CC BY-NC-ND 2.5
+# (https://creativecommons.org/licenses/by-nc-nd/2.5/). Beispielskript für OFFtitles (Skriptformat 1, Beschreibung: docs/skriptformat.md)
+# Jeder Block beginnt mit seiner Nummer [n], Leerzeilen sind nur zur Übersicht.
+# Jede Textzeile beginnt mit dem Sprachkürzel.
+@format offtitles 1
+@titel Beispiel
+@quelle de
+@sprachen de en
+
+[1]
+sprecher: ERZÄHLERIN
+de: Guten Abend und herzlich willkommen im Theater.
+en: Good evening and welcome to the theatre.
+
+[2]
+de: Heute erzählen wir eine Geschichte über das Zuhören.
+en: Tonight we tell a story about listening.
+[CUE osc /cue/1/go]
+
+[3]
+sprecher: ERZÄHLER
+regie: tritt neben sie
+de: Wer zuhört, versteht mehr, als gesagt wird.
+en: Whoever listens understands more than is said.
+
+[4]
+de: Und wer nicht zuhört, verpasst den besten Teil.
+en: And whoever does not listen misses the best part.
+[CUE+1 midi note 60]
+
+[5]
+sprecher: ERZÄHLERIN
+de: Das Licht geht aus, die Bühne gehört euch.
+en: The lights go down, the stage is yours.
+regie: Black.
