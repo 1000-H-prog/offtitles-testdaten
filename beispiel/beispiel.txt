@@ -1,5 +1,5 @@
-# Beispielskript für OFFtitles. Urheber: OFFtitles-Projekt (1000-H-prog), Lizenz CC BY-NC-ND 2.5
-# (https://creativecommons.org/licenses/by-nc-nd/2.5/). Beispielskript für OFFtitles (Skriptformat 1, Beschreibung: docs/skriptformat.md)
+# Beispielskript für OFFtitles (Skriptformat 1, Beschreibung: docs/skriptformat.md im OFFtitles-Repository)
+# Urheber: OFFtitles-Projekt (1000-H-prog). Lizenz: CC BY-NC-ND 2.5, https://creativecommons.org/licenses/by-nc-nd/2.5/
 # Jeder Block beginnt mit seiner Nummer [n], Leerzeilen sind nur zur Übersicht.
 # Jede Textzeile beginnt mit dem Sprachkürzel.
 @format offtitles 1
