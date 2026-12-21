@@ -1,0 +1,4345 @@
+@format offtitles 1
+@titel Jedermann
+@quelle de
+@sprachen de
+@fassung Strichfassung nach Mitschnitt Odyssee Theater Wien 2006 (archive.org jedermann_2006), automatisch abgeleitet
+# Quelle und Lizenz: Strichfassung nach der Aufnahme „Jedermann“, Odyssee Theater Wien 2006, Regie Wolfgang Peter,
+# aufgenommen von Philipp Esselbach (Esselbach Internet Solutions / Odyssee Theater), https://archive.org/details/jedermann_2006,
+# auf Grundlage des gemeinfreien Originals (Project Gutenberg Nr. 28949). Lizenz: CC BY-NC-ND 2.5,
+# https://creativecommons.org/licenses/by-nc-nd/2.5/ (Namensnennung, nicht kommerziell, keine Bearbeitung).
+# Grundlage: Buchtext Project Gutenberg #28949 (gemeinfrei). Blocknummern = Nummern im vollständigen Buchskript;
+# Lücken sind Striche. Wortlaut bleibt Buchtext; Abweichungen stehen in der Prüfliste.
+# Zeit je Block als Kommentar: Teil der Aufnahme, Beginn-Ende (h:mm:ss).
+# Der Test läuft nur über Teil 1. Die Blöcke aus Teil 2 (ungestrichen, Buchtext vollständig) sind nicht mehr Teil des Tests.
+
+[1]
+sprecher: SPIELANSAGER
+# zeit: teil 1 0:00:17-0:00:27
+de: Jetzt habet allsamt Achtung Leut Und hört was wir vorstellen heut!
+
+[2]
+# zeit: teil 1 0:00:28-0:00:42
+de: Ist als ein geistlich Spiel bewandt Vorladung Jedermanns ist es zubenannt.
+
+[3]
+# zeit: teil 1 0:00:44-0:00:52
+de: Darin Euch wird gewiesen werden, Wie unsere Tag und Werk auf Erden
+
+[4]
+# zeit: teil 1 0:00:54-0:01:10
+de: Vergänglich sind und hinfällig gar. Der Hergang ist recht schön und klar,
+
+[5]
+# zeit: teil 1 0:01:10-0:01:21
+de: Der Stoff ist kostbar von dem Spiel Dahinter aber liegt noch viel
+
+[6]
+# zeit: teil 1 0:01:22-0:01:36
+de: Das müßt Ihr zu Gemüt führen Und aus dem Inhalt die Lehr ausspüren.
+
+[7]
+sprecher: GOTT DER HERR
+# zeit: teil 1 0:01:59-0:02:03
+de: Fürwahr mag länger das nit ertragen, Daß alle Kreatur gegen mich
+
+[8]
+# zeit: teil 1 0:02:03-0:02:10
+de: Ihr Herz verhärtet böslich, Daß sie ohn einige Furcht vor mir
+
+[10]
+# zeit: teil 1 0:02:13-0:02:21
+de: In Sünd ersoffen, das ist was sie sind, Und kennen mich nit für ihren Gott,
+
+[11]
+# zeit: teil 1 0:02:21-0:02:30
+de: Ihr Trachten geht auf irdisch Gut allein Und was darüber, das ist ihr Spott,
+
+[12]
+# zeit: teil 1 0:02:35-0:02:51
+de: Und wie ich sie mir anschau zur Stund So han sie rein vergessen den Bund
+
+[13]
+# zeit: teil 1 0:02:51-0:02:57
+de: Den ich mit ihnen aufgericht hab Da ich am Holz mein Blut hingab.
+
+[14]
+# zeit: teil 1 0:03:00-0:03:06
+de: Auf daß sie sollten das Leben erlangen Bin ich am Marterholz gehangen.
+
+[15]
+# zeit: teil 1 0:03:06-0:03:13
+de: Hab ihnen die Dörn aus dem Fuß getan Und auf meinem Haupt sie getragen als Kron.
+
+[16]
+# zeit: teil 1 0:03:17-0:03:24
+de: So viel ich vermocht, hab ich vollbracht Und nun wird meiner schlecht geacht.
+
+[17]
+# zeit: teil 1 0:03:27-0:03:31
+de: Darum will ich in rechter Eil Gerichtstag halten über sie
+
+[18]
+# zeit: teil 1 0:03:31-0:03:43
+de: Und Jedermann richten nach seinem Teil. Wo bist du, Tod, mein starker Bot? Tritt vor mich hin.
+
+[19]
+sprecher: TOD
+# zeit: teil 1 0:03:48-0:03:56
+de: Allmächtiger Gott, hier sieh mich stehn, Nach deinem Befehl werd ich botengehn.
+
+[20]
+sprecher: GOTT
+# zeit: teil 1 0:03:59-0:04:08
+de: Geh du zu Jedermann und zeig in meinem Namen ihm an Er muß eine Pilgerschaft antreten
+
+[21]
+# zeit: teil 1 0:04:08-0:04:15
+de: Mit dieser Stund und heutigem Tag Der er sich nicht entziehen mag.
+
+[22]
+# zeit: teil 1 0:04:15-0:04:24
+de: Und heiß ihn mitbringen sein Rechenbuch Und daß er nicht Aufschub, noch Zögerung such.
+
+[23]
+sprecher: TOD
+# zeit: teil 1 0:04:27-0:04:31
+de: Herr, ich will die ganze Welt abrennen Und sie heimsuchen Groß und Klein,
+
+[24]
+# zeit: teil 1 0:04:38-0:04:43
+de: Die Gotts Gesetze nit erkennen Und unter das Vieh gefallen sein.
+
+[25]
+# zeit: teil 1 0:04:43-0:04:52
+de: Der sein Herz hat auf irdisch Gut geworfen, Den will ich mit einem Streich treffen,
+
+[26]
+# zeit: teil 1 0:04:53-0:04:57
+de: Daß seine Augen brechen Und er nit findt die Himmelspforten
+
+[27]
+# zeit: teil 1 0:04:58-0:05:11
+de: Es sei denn, daß Almosen und Mildtätigkeit Befreundt ihm wären und hilfsbereit.
+
+[28]
+sprecher: JEDERMANN
+# zeit: teil 1 0:05:21-0:05:24
+de: Spring du um meinen Hausvogt schnell, Muß ihm aufgeben einen Befehl.
+
+[29]
+# zeit: teil 1 0:05:28-0:05:36
+de: Mein Haus hat ein gut Ansehn, das ist wahr, Steht stattlich da, vornehm und reich,
+
+[30]
+# zeit: teil 1 0:05:36-0:05:42
+de: Kommt in der Stadt kein andres gleich. Hab drin köstlichen Hausrat die Meng,
+
+[31]
+# zeit: teil 1 0:05:42-0:05:46
+de: Viele Truhen, viele Spind, Dazu ein großes Hausgesind,
+
+[32]
+# zeit: teil 1 0:05:47-0:05:52
+de: Einen schönen Schatz von gutem Geld Und vor den Toren manch Stück Feld,
+
+[33]
+# zeit: teil 1 0:05:52-0:05:58
+de: Auch Landsitz, Meierhöf voll Vieh, Von denen ich Zins und Renten zieh,
+
+[34]
+# zeit: teil 1 0:05:58-0:06:01
+de: Daß ich mir wahrlich machen mag, So heut wie morgen fröhliche Tag.
+
+[35]
+# zeit: teil 1 0:06:04-0:06:11
+de: Vogt, bring einen Säckel Geldes straff, Den hab ich vergessen in Gürtel zu tun,
+
+[36]
+# zeit: teil 1 0:06:11-0:06:15
+de: Und merk, was ich dir noch anschaff: Für morgen wird ein Frühmahl gericht,
+
+[37]
+# zeit: teil 1 0:06:16-0:06:21
+de: Das muß bereit't sein aufs allerbest Kommen Verwandte und fremde Gäst.
+
+[38]
+# zeit: teil 1 0:06:21-0:06:27
+de: Der Tisch muß prächtig sein bestellt, Schick her den Koch, du geh ums Geld.
+
+[39]
+# zeit: teil 1 0:06:27-0:06:36
+de: Ein köstlich Frühmahl befehl ich an Für morgen.
+
+[40]
+sprecher: KOCH
+# zeit: teil 1 0:06:36-0:06:40
+de: Ja, und soll ich dann Einen jeden Gang bereiten frisch?
+
+[41]
+sprecher: JEDERMANN
+# zeit: teil 1 0:06:40-0:06:44
+de: Daß dich das Fieber rüttel, frisch! Kein Überbleibsel auf meinen Tisch.
+
+[42]
+sprecher: KOCH
+# zeit: teil 1 0:06:45-0:06:50
+de: Es wär von gestern geblieben die Meng Zumindest für zwei kalte Gäng.
+
+[43]
+sprecher: JEDERMANN
+# zeit: teil 1 0:06:51-0:06:55
+de: Du Esels-Koch bist so vermessen, Soll ich eine Bettlermahlzeit essen?
+
+[44]
+# zeit: teil 1 0:06:56-0:07:04
+de: Acht du auf meine Mägd und Knecht, Gefallen mir allermaßen nit recht.
+
+[45]
+# zeit: teil 1 0:07:04-0:07:11
+de: Dafür stehst du an der obersten Stell, Daß du auf sie – da kommt mein Gesell.
+
+[46]
+# zeit: teil 1 0:07:14-0:07:25
+de: Hätt beinah müssen auf dich warten, Wir wollen jetzt vors Stadttor gehen
+
+[47]
+# zeit: teil 1 0:07:26-0:07:30
+de: Und uns dort das Grundstück ansehen, Obs tauglich ist für einen Lustgarten.
+
+[48]
+sprecher: GESELL
+# zeit: teil 1 0:07:31-0:07:35
+de: Hast Fortunati Säckel in der Hand, Dann ist die Sach schon recht bewandt.
+
+[49]
+# zeit: teil 1 0:07:35-0:07:44
+de: Ja, bei dir gilts: gewünscht ist schon getan, Du hasts danach, drum steht dirs an.
+
+[50]
+sprecher: ARMER NACHBAR
+# zeit: teil 1 0:07:51-0:08:00
+de: Das ist des reichen Jedermann Haus. Oh, Herr, dich bitt ich überaus
+
+[51]
+# zeit: teil 1 0:08:01-0:08:08
+de: Wollest dich hilfreich meiner erbarmen, Mildtätig beistehn einem Armen.
+
+[52]
+sprecher: GESELL
+# zeit: teil 1 0:08:08-0:08:11
+de: Ja, wie gesprochen, wir müssen eilen, Dürfen uns gar nit länger verweilen.
+
+[53]
+sprecher: ARMER NACHBAR
+# zeit: teil 1 0:08:13-0:08:14
+de: Oh, Jedermann, erbarm dich mein.
+
+[55]
+sprecher: JEDERMANN
+# zeit: teil 1 0:08:14-0:08:19
+de: Ich? Wer solls sein?
+
+[56]
+sprecher: ARMER NACHBAR
+# zeit: teil 1 0:08:23-0:08:27
+de: Oh, Jedermann, zu dir heb ich die Hand, Hab auch einst bessre Tag gekannt.
+
+[57]
+# zeit: teil 1 0:08:28-0:08:33
+de: War einst dein Nachbar, Haus bei Haus, Dann hab ich müssen weichen draus.
+
+[58]
+sprecher: JEDERMANN
+# zeit: teil 1 0:08:33-0:08:34
+de: Schon gut!
+
+[59]
+sprecher: ARMER NACHBAR
+# zeit: teil 1 0:08:36-0:08:37
+de: Das ist eine Gabe gering.
+
+[60]
+sprecher: JEDERMANN
+# zeit: teil 1 0:08:39-0:08:42
+de: Meinst du? Gottsblut! So reut mich doch das Ding.
+
+[61]
+sprecher: ARMER NACHBAR
+# zeit: teil 1 0:08:43-0:08:51
+de: Davon mein nachbarlich Bruderteil, So wär ich wieder gesund und heil.
+
+[62]
+sprecher: JEDERMANN
+# zeit: teil 1 0:08:52-0:08:52
+de: Davon?
+
+[63]
+sprecher: ARMER NACHBAR
+# zeit: teil 1 0:08:53-0:08:57
+de: Es ist an dem, ich knie vor dir, Nur diesen Beutel teil mit mir.
+
+[64]
+sprecher: JEDERMANN
+# zeit: teil 1 0:08:58-0:08:58
+de: Nur?
+
+[65]
+sprecher: GESELL
+# zeit: teil 1 0:08:59-0:09:05
+de: Selbig ist besessen alls! Hättst tausend Bettler auf dem Hals.
+
+[66]
+# zeit: teil 1 0:09:06-0:09:09
+de: Was tausend, hunderttausend gleich!
+
+[67]
+sprecher: ARMER NACHBAR
+# zeit: teil 1 0:09:09-0:09:19
+de: Bist allermaßen mächtig reich. Teilst du den Beutel auf gleich und gleich,
+
+[68]
+# zeit: teil 1 0:09:19-0:09:23
+de: Dir bleiben die Truhen voll im Haus, Dir fließen Zins und Renten zu.
+
+[69]
+sprecher: JEDERMANN
+# zeit: teil 1 0:09:24-0:09:29
+de: Mann, wer heißt dich, mein Schrank und Truh, Mein Zins und Rent in Mund nehmen?
+
+[70]
+sprecher: GESELL
+# zeit: teil 1 0:09:29-0:09:33
+de: Ich tät mich allerwegen schämen.
+
+[75]
+sprecher: ARMER NACHBAR
+# zeit: teil 1 0:09:33-0:09:44
+de: Wenn dieses Geld für den Garten ist, So brauchts für dich nur einen Wink,
+
+[76]
+# zeit: teil 1 0:09:44-0:09:48
+de: Für einen Beutel hast du zehn, Heiß einen andern bringen flink,
+
+[77]
+# zeit: teil 1 0:09:48-0:09:50
+de: Den teil mit mir, bist du ein Christ.
+
+[78]
+sprecher: JEDERMANN
+# zeit: teil 1 0:09:50-0:09:56
+de: Der nächste, brächt man ihn herbei, Der Beutel, der wär auch nit frei.
+
+[79]
+# zeit: teil 1 0:09:57-0:10:02
+de: Mein Geld muß für mich werken und laufen Mit Tod und Teufel hart sich raufen,
+
+[80]
+# zeit: teil 1 0:10:02-0:10:06
+de: Weit reisen und auf Zins ausliegen, Damit ich soll, was mir zusteht, kriegen.
+
+[81]
+# zeit: teil 1 0:10:08-0:10:14
+de: Auch kosten mich meine Häuser gar viel, Pferd halten, Hund und Hausgesind
+
+[82]
+# zeit: teil 1 0:10:14-0:10:17
+de: Und was die andern Dinge sind, Die alleweil zu der Sach gehören,
+
+[83]
+# zeit: teil 1 0:10:17-0:10:23
+de: Lustgärten, Fischteich, Jagdgeheg, Das braucht mehr Pfleg als ein klein Kind,
+
+[84]
+# zeit: teil 1 0:10:24-0:10:28
+de: Muß stets daran gebessert sein, Kost' alls viel Geld, muß noch viel Geld hinein.
+
+[85]
+# zeit: teil 1 0:10:28-0:10:35
+de: »Ein reicher Mann« ist schnell gesagt, Doch unsereins ist hart geplagt
+
+[86]
+# zeit: teil 1 0:10:35-0:10:38
+de: Und allerwegen hergenommen, Das ist dir nicht zu Sinn kommen!
+
+[89]
+# zeit: teil 1 0:10:40-0:10:43
+# GEKÜRZT (prüfen), gestrichen: Ohn eine allzeit offne Hand.
+de: Ist alls schon recht, muß nur dafür
+
+[90]
+# zeit: teil 1 0:10:43-0:10:47
+de: Ein Fug und ein Gesetz auch walten Und jeglich Teil daran sich halten.
+
+[91]
+# zeit: teil 1 0:10:47-0:10:51
+de: Und achten gnau was ihm gebühr: Dawider hast du dich verfehlt,
+
+[92]
+# zeit: teil 1 0:10:53-0:10:56
+de: Wär all mein Geld und Gut gezählt Und ausgeteilt auf jeglichen Christ,
+
+[93]
+# zeit: teil 1 0:10:57-0:11:00
+de: Der Almosens bedürftig ist, Es käm mein Seel nit mehr auf dich
+
+[94]
+# zeit: teil 1 0:11:01-0:11:05
+de: Als dieser Schilling sicherlich, Drum empfang ihn unverweil,
+
+[95]
+# zeit: teil 1 0:11:05-0:11:07
+de: Ist dein gebührend richtig Teil.
+
+[96]
+sprecher: GESELL
+# zeit: teil 1 0:11:07-0:11:24
+# GEKÜRZT (prüfen), gestrichen: Dem hast dus geben recht mit Fug,
+de: Ja, das weiß Gott, viel Geld macht klug.
+
+[98]
+# zeit: teil 1 0:11:24-0:11:29
+de: Was ist das für einer Mutter Sohn, Den sie da bringen hergeführt,
+
+[99]
+# zeit: teil 1 0:11:29-0:11:39
+de: Die Arme kreuzweis aufgeschnürt? Mich dünkt, das geht an ein Schuldturmwerfen,
+
+[100]
+# zeit: teil 1 0:11:41-0:11:49
+de: Hätt sich auch mehr in acht nehmen derfen. Jetzt muß er's bei Wasser und Brot bedenken
+
+[101]
+# zeit: teil 1 0:11:49-0:11:54
+# GEKÜRZT (prüfen), gestrichen: du hast halt ein Reimspiel
+de: Oder sich an einen Nagel henken. Ja, Mann, trieben
+
+[102]
+# zeit: teil 1 0:11:59-0:12:06
+de: Und Schulden auf Gulden, die reimen gar gut.
+
+[103]
+sprecher: SCHULDKNECHT
+# zeit: teil 1 0:12:08-0:12:11
+de: Hat mancher sein Schuldbuch nit in der Hut Und ist drin vieles in Übel geschrieben.
+
+[104]
+sprecher: JEDERMANN
+# zeit: teil 1 0:12:11-0:12:13
+de: Auf wen geht das?
+
+[105]
+sprecher: SCHULDKNECHT
+# zeit: teil 1 0:12:13-0:12:15
+de: Auf den, der fragt allweil.
+
+[106]
+sprecher: JEDERMANN
+# zeit: teil 1 0:12:15-0:12:19
+de: Bins nit bewußt für meinen Teil, Weiß nit, für wen du mich willst nehmen.
+
+[107]
+sprecher: SCHULDKNECHT
+# zeit: teil 1 0:12:20-0:12:22
+de: In deiner Haut wollt ich mich schämen.
+
+[108]
+sprecher: JEDERMANN
+# zeit: teil 1 0:12:22-0:12:29
+de: Gibst harte Wort mir ohn Gebühr, Dir gehts nit wohl, was kann ich dafür?
+
+[109]
+sprecher: SCHULDKNECHT
+# zeit: teil 1 0:12:30-0:12:31
+de: Für harte Stöß sind sanft meine Wort.
+
+[110]
+sprecher: JEDERMANN
+# zeit: teil 1 0:12:32-0:12:33
+de: Wer stößt dich?
+
+[111]
+sprecher: SCHULDKNECHT
+# zeit: teil 1 0:12:33-0:12:35
+de: Du, an einen harten Ort.
+
+[112]
+sprecher: JEDERMANN
+# zeit: teil 1 0:12:35-0:12:37
+de: Ich kenn dich auch vom Ansehen nit.
+
+[113]
+sprecher: SCHULDKNECHT
+# zeit: teil 1 0:12:38-0:12:40
+de: Ist doch dein Fuß, der auf mich tritt.
+
+[114]
+sprecher: JEDERMANN
+# zeit: teil 1 0:12:40-0:12:43
+de: Das wär mir seltsam, daß ich so tät Und nichts davon in Wissen hätt.
+
+[115]
+sprecher: SCHULDKNECHT
+# zeit: teil 1 0:12:44-0:12:49
+de: Dein Nam steht auf einem Schuldschein, Der bringt mich in diesen Kerker hinein.
+
+[116]
+sprecher: JEDERMANN
+# zeit: teil 1 0:12:49-0:12:51
+de: Bei meinem Patron, was geht's mich an?
+
+[117]
+sprecher: SCHULDKNECHT
+# zeit: teil 1 0:12:53-0:12:57
+de: Bist doch der selbige Jedermann, In dessen Namen und Antrag
+
+[118]
+# zeit: teil 1 0:12:57-0:13:00
+de: Beschehn ist wider mich die Klag! Daß ich in einen Turm werd bracht
+
+[119]
+# zeit: teil 1 0:13:00-0:13:02
+de: Geschieht allein durch deine Vollmacht.
+
+[120]
+sprecher: JEDERMANN
+# zeit: teil 1 0:13:02-0:13:06
+de: Ich wasch in Unschuld meine Händ Als einer, der diese Sach nit kennt.
+
+[121]
+sprecher: SCHULDKNECHT
+# zeit: teil 1 0:13:07-0:13:11
+de: Deine Helfers-Helfer und Werkzeug halt, Die tun mir Leibes- und Lebensgewalt.
+
+[122]
+# zeit: teil 1 0:13:11-0:13:16
+de: Der Hintermann bist du von der Sach, Das bring dir zeitlich und ewig Schmach.
+
+[123]
+# zeit: teil 1 0:13:16-0:13:18
+de: In Grund und Boden sollst dich schämen.
+
+[124]
+sprecher: JEDERMANN
+# zeit: teil 1 0:13:18-0:13:23
+de: Wer hieß dich Geld auf Zinsen nehmen? Nun hast du den gerechten Lohn.
+
+[125]
+# zeit: teil 1 0:13:24-0:13:29
+de: Mein Geld weiß nit von dir noch mir Und kennt kein Ansehen der Person.
+
+[126]
+# zeit: teil 1 0:13:30-0:13:35
+de: Verstrichne Zeit, verfallner Tag, Gegen die bring deine Klag.
+
+[127]
+sprecher: SCHULDKNECHT
+# zeit: teil 1 0:13:35-0:13:40
+de: Er höhnt und spottet meiner Not! Da seht ihr einen reichen Mann.
+
+[128]
+# zeit: teil 1 0:13:40-0:13:46
+de: Sein Herz weiß nichts von Gotts Gebot, Hat tausend Schuldbrief in seinem Schrein
+
+[129]
+# zeit: teil 1 0:13:46-0:13:48
+de: Und läßt uns Arme in Not und Pein.
+
+[130]
+sprecher: SCHULDKNECHTS WEIB
+# zeit: teil 1 0:13:49-0:13:52
+de: Kannst du dich nit erbarmen hier, Zerreißen ein verflucht Papier,
+
+[131]
+# zeit: teil 1 0:13:53-0:13:57
+de: Anstatt daß meinen Kindern da Der Vater wird in Turm geschmissen,
+
+[132]
+# zeit: teil 1 0:13:57-0:14:02
+de: Von dem dir nie kein Leid geschah! Hast du kein Ehr und kein Gewissen,
+
+[133]
+# zeit: teil 1 0:14:03-0:14:07
+de: Trägst du mit Ruh der Waisen Fluch Und denkst nit an dein eigen Schuldbuch,
+
+[134]
+# zeit: teil 1 0:14:07-0:14:11
+de: Das du mußt vor den Richter bringen, Wenns kommt zu den vier letzten Dingen?
+
+[135]
+sprecher: JEDERMANN
+# zeit: teil 1 0:14:11-0:14:19
+de: Weib, du sprichst was du schlecht verstehst, Es ist aus Bosheit nit gewest
+
+[136]
+# zeit: teil 1 0:14:19-0:14:23
+de: Man hat sich voll und recht bedacht, Eh man die scharfe Klag einbracht.
+
+[137]
+# zeit: teil 1 0:14:23-0:14:28
+de: Geld ist wie eine andere War Das sind Verträg und Rechte klar.
+
+[138]
+sprecher: GESELL
+# zeit: teil 1 0:14:30-0:14:35
+de: Wär schimpflich um die Welt bestellt Wenns anders herging in der Welt.
+
+[139]
+sprecher: SCHULDKNECHTS WEIB
+# zeit: teil 1 0:14:36-0:14:40
+de: Geld ist ein Pfennig, den eins leiht Dem Nächsten um Gottes Barmherzigkeit.
+
+[140]
+sprecher: SCHULDKNECHT
+# zeit: teil 1 0:14:42-0:14:46
+de: Geld ist nicht so wie andre War Ist ein verflucht und zaubrisch Wesen,
+
+[141]
+# zeit: teil 1 0:14:47-0:14:51
+de: Wer seine Hand ausreckt darnach Nimmt an der Seele Schaden und Schmach,
+
+[142]
+# zeit: teil 1 0:14:51-0:14:55
+de: Davon er nimmer wird genesen. Des Satans Fangnetz in der Welt
+
+[143]
+# zeit: teil 1 0:14:55-0:14:57
+de: Hat keinen andern Nam als Geld.
+
+[144]
+sprecher: JEDERMANN
+# zeit: teil 1 0:14:57-0:15:01
+de: Du lästerst als ein rechter Narr, Weiß nicht wozu ich hier verharr,
+
+[145]
+# zeit: teil 1 0:15:01-0:15:06
+de: Gibst vor, du achtest das Geld gering Und war dir schier ein göttlich Ding!
+
+[146]
+# zeit: teil 1 0:15:07-0:15:13
+de: Nun möchtest ihm sein Ansehen rauben, Bist wie der Fuchs mit sauern Trauben.
+
+[147]
+# zeit: teil 1 0:15:13-0:15:17
+de: Doch wer so hinterm Rücken schmäht, Der findt keinen Glauben für seine Red.
+
+[148]
+sprecher: SCHULDKNECHT
+# zeit: teil 1 0:15:17-0:15:22
+de: Aus meinen Leiden hab ich Gewinn Daß ich vermag in meinem Sinn
+
+[149]
+# zeit: teil 1 0:15:22-0:15:26
+de: Des Teufels Fallstrick zu erkennen Und meine Seel vom Geld abtrennen.
+
+[150]
+sprecher: GESELL
+# zeit: teil 1 0:15:27-0:15:29
+de: Geld ist längst abgetrennt von dir Drum hast dort im Turm Quartier.
+
+[151]
+sprecher: JEDERMANN
+# zeit: teil 1 0:15:32-0:15:39
+de: Nimm die Belehrung von mir an Das war ein weiser und hoher Mann
+
+[152]
+# zeit: teil 1 0:15:39-0:15:43
+de: Der uns das Geld ersonnen hat, An niederen Tauschens und Kramens statt
+
+[153]
+# zeit: teil 1 0:15:44-0:15:48
+de: Dadurch ist unsere ganze Welt In ein höher Ansehen gestellt
+
+[154]
+# zeit: teil 1 0:15:48-0:15:53
+de: Und jeder Mensch in seinem Bereich Schier einer kleinen Gottheit gleich.
+
+[155]
+# zeit: teil 1 0:15:54-0:15:57
+de: Daß er in seinem Machtbezirk Gar viel hervorbring und bewirk.
+
+[156]
+# zeit: teil 1 0:15:58-0:16:02
+de: Gar vieles zieht er sich herbei Und ohn viel Aufsehen und Geschrei,
+
+[157]
+# zeit: teil 1 0:16:02-0:16:06
+de: Beherrscht er abertausend Händ, Ist allerwegen ein Regent.
+
+[158]
+# zeit: teil 1 0:16:06-0:16:14
+de: Da ist kein Ding zu hoch noch fest, Das sich um Geld nicht kaufen läßt.
+
+[159]
+# zeit: teil 1 0:16:14-0:16:19
+de: Du kaufst das Land mitsamt dem Knecht Ja, von des Kaisers verbrieftem Recht
+
+[160]
+# zeit: teil 1 0:16:19-0:16:24
+de: Das alle Zeit unschätzbar ist Und eingesetzt von Jesu Christ
+
+[161]
+# zeit: teil 1 0:16:24-0:16:27
+de: Davon ist ein gerechtsam Teil Für Geld halt allerwegen feil,
+
+[162]
+# zeit: teil 1 0:16:28-0:16:34
+de: Darüber weiß ich keine Gewalt, Vor der muß jeglicher sich neigen
+
+[163]
+# zeit: teil 1 0:16:34-0:16:37
+de: Und muß die Reverenz bezeigen Dem, was ich da in Händen halt.
+
+[164]
+sprecher: SCHULDKNECHTS WEIB
+# zeit: teil 1 0:16:38-0:16:42
+de: Du bist in Teufels Lob nit faul, Wie zu der Predigt geht dein Maul.
+
+[165]
+# zeit: teil 1 0:16:42-0:16:45
+de: Gibst da dem Mammonsbeutel Ehr, Als obs das Tabernakel wär.
+
+[166]
+sprecher: JEDERMANN
+# zeit: teil 1 0:16:45-0:16:50
+de: Ich gebe Ehr, wem Ehr gebühr, Und läster nicht wo ich die Macht verspür.
+
+[167]
+sprecher: SCHULDKNECHT
+# zeit: teil 1 0:16:51-0:16:56
+de: Was hilft dein Weinen, liebe Frau, Der Mammon hat mich in der Klau.
+
+[168]
+# zeit: teil 1 0:16:57-0:17:01
+de: Warum hab ich mich ihm ergeben, Nun ists vorbei mit diesem Leben.
+
+[169]
+sprecher: SCHULDKNECHTS WEIB
+# zeit: teil 1 0:17:02-0:17:07
+de: Kannst du das sehn und stehst wie Stein? Wo bett ich heut die Kinder mein?
+
+[170]
+sprecher: JEDERMANN
+# zeit: teil 1 0:17:18-0:17:22
+de: Tu mirs zulieb, geh da hint nach Und sieh im stillen zu der Sach.
+
+[171]
+# zeit: teil 1 0:17:23-0:17:28
+de: Der Mann kommt in Turm, da mag nichts frommen, Dem Weib gewähr ich ein Unterkommen
+
+[172]
+# zeit: teil 1 0:17:28-0:17:31
+de: Und was sie nötig hat zum Leben Zusamt den Kindern, das will ich ihr geben.
+
+[173]
+# zeit: teil 1 0:17:32-0:17:36
+de: Mein Hausvogt soll mir darnach sehn Und ihr freimachen eine Kammer
+
+[174]
+# zeit: teil 1 0:17:37-0:17:41
+de: Doch will ich Plärrens ledig gehn Ihre Not nicht wissen, noch Gejammer.
+
+[175]
+# zeit: teil 1 0:17:41-0:17:46
+de: Das ist ein erzverdrießlich Sach Man lebt geruhig vor sich hin
+
+[176]
+# zeit: teil 1 0:17:46-0:17:50
+de: Hat wahrlich Böses nit im Sinn Und wird am allerschönsten Tag
+
+[177]
+# zeit: teil 1 0:17:50-0:17:54
+de: Hineingezogen und weiß nit wie In Hader, Bitternis und Klag
+
+[178]
+# zeit: teil 1 0:17:54-0:18:00
+de: Und aufgescheucht aus seiner Ruh. Ich frag dich, wie komm ich dazu:
+
+[179]
+# zeit: teil 1 0:18:00-0:18:05
+de: Was geht mich an dem Kerl sein Taglauf? Er hats halt angelegt darauf,
+
+[180]
+# zeit: teil 1 0:18:05-0:18:12
+de: Nun steckt er drin, schreit ach und weh Das folgt halt wie aufs A das B.
+
+[181]
+# zeit: teil 1 0:18:13-0:18:20
+de: Ein Häusel baun mit fremdem Geld, Wer also haust, um den ists so bestellt.
+
+[182]
+# zeit: teil 1 0:18:20-0:18:24
+de: Das ist seit Adams Zeit der Lauf, Ist nit erst kürzlich kommen auf.
+
+[183]
+# zeit: teil 1 0:18:25-0:18:29
+de: Zum Schluß aber tät ers in d' Schuh schieben, Dem, so er Haufen Geldes schuldig blieben.
+
+[184]
+# zeit: teil 1 0:18:30-0:18:33
+de: Dess Langmut und Geduld arg viel Hat müssen herhalten zu dem Spiel
+
+[185]
+# zeit: teil 1 0:18:34-0:18:37
+de: Der selbig erbarmungsvolle Mann Der wär ihm gar ein Teufel dann.
+
+[186]
+# zeit: teil 1 0:18:37-0:18:45
+de: Jetzt aber, daß ich es ehrlich sag, Steht mir der Sinn nit mehr darnach,
+
+[187]
+# zeit: teil 1 0:18:45-0:18:54
+de: Daß ich einen Lustgarten anschau, Auch wird es duster schon und grau.
+
+[188]
+# zeit: teil 1 0:18:54-0:18:58
+de: Tu mir die Lieb, mein guter Gesell, Wenn du das andre besorgt hast schnell,
+
+[189]
+# zeit: teil 1 0:18:58-0:19:03
+de: Trag den Kaufschilling da zurecht, Weil die Versäumnis mir Ärgernis brächt.
+
+[190]
+# zeit: teil 1 0:19:04-0:19:09
+de: Der Garten zusamt dem Lusthaus drein Soll alls für meine Freundin sein
+
+[191]
+# zeit: teil 1 0:19:09-0:19:12
+de: Auf einen Jahrtag ein Angebind.
+
+[192]
+sprecher: GESELL
+# zeit: teil 1 0:19:13-0:19:19
+de: Bei der ich dich doch heut Abend find? Ich bring dir den Kaufbrief gleich dahin
+
+[193]
+# zeit: teil 1 0:19:19-0:19:22
+de: Ausgefertigt nach deinem Sinn.
+
+[194]
+sprecher: JEDERMANN
+# zeit: teil 1 0:19:22-0:19:28
+de: Hab vielen Dank, du guter Gesell, Mich drängts, daß ich dort hinkomm schnell
+
+[195]
+# zeit: teil 1 0:19:29-0:19:32
+de: Ist doch der einzige Ort in der Welt, Wo nichts mir meine Lust vergällt.
+
+[196]
+# zeit: teil 1 0:19:34-0:19:38
+de: Ist recht ein paradiesisch Gut Was ihre Lieb mir bereiten tut.
+
+[197]
+# zeit: teil 1 0:19:39-0:19:42
+de: Darum hab ich im Willen dies Ding Daß ich ein Angebind ihr bring,
+
+[198]
+# zeit: teil 1 0:19:42-0:19:47
+de: Darin ich wie in einem Gleichnis und Spiegel Ihr meine Dankbarkeit besiegel.
+
+[199]
+sprecher: GESELL
+# zeit: teil 1 0:19:48-0:19:51
+de: Wie willst das tun, in welcher Weis?
+
+[200]
+sprecher: JEDERMANN
+# zeit: teil 1 0:19:52-0:19:58
+de: Dazu richt ich den Garten mit Fleiß Und stell inmitten ein Lusthaus hin,
+
+[201]
+# zeit: teil 1 0:19:58-0:20:03
+de: Das bau ich recht nach meinem Sinn Als einen offenen Altan
+
+[202]
+# zeit: teil 1 0:20:03-0:20:09
+de: Mit schönen steinernen Säulen daran Auch springende Wasser und erzene Bild
+
+[203]
+# zeit: teil 1 0:20:10-0:20:15
+de: Die sollen nicht fehlen zur vollen Zier Und dann ich die Anlag also führ,
+
+[204]
+# zeit: teil 1 0:20:15-0:20:21
+de: Daß unter dem Morgen- und Abendwind Ein Ruch von Blumen mancher Art
+
+[205]
+# zeit: teil 1 0:20:21-0:20:26
+de: Daherstreich allezeit gelind Von Lilien, Rosen und Nelken zart.
+
+[206]
+# zeit: teil 1 0:20:29-0:20:35
+de: Auch führ ich jederseits Gäng und Bogen Von Buschwerk alls so dicht gezogen,
+
+[207]
+# zeit: teil 1 0:20:35-0:20:38
+de: Daß eines noch zu hellem Mittag Sich Kühl und Frieden finden mag
+
+[208]
+# zeit: teil 1 0:20:38-0:20:41
+de: Und einen ungequälten Ort, Der von der Sonne niemals dorrt.
+
+[209]
+# zeit: teil 1 0:20:42-0:20:49
+de: Desgleichen an einer verborgenen Stätte Recht wie der Nymphe quillend Bette
+
+[210]
+# zeit: teil 1 0:20:49-0:20:54
+de: Laß ich aus kühlem glatten Stein Eine fließende Badstub errichtet sein.
+
+[211]
+sprecher: GESELL
+# zeit: teil 1 0:20:55-0:21:02
+de: Das wird ein köstlich Gärtlein, fürwahr, Und seinesgleichen nit leicht zu finden.
+
+[212]
+sprecher: JEDERMANN
+# zeit: teil 1 0:21:02-0:21:07
+de: Das will ich meiner Liebsten einbinden Und nehm sie dann an beide Händ
+
+[213]
+# zeit: teil 1 0:21:07-0:21:12
+de: Und führ sie hinein, damit sie erkennt In diesem Gärtlein köstlich und mild
+
+[214]
+# zeit: teil 1 0:21:12-0:21:18
+de: Ihr eigen abgespiegelt Bild. Die allzeit liebreich mich ergetzt
+
+[215]
+# zeit: teil 1 0:21:18-0:21:22
+de: Mit Hitz und Schattenkühl mich letzt Und einem verschlossenen Gärtlein gleich
+
+[216]
+# zeit: teil 1 0:21:22-0:21:25
+de: Den Gärtner selig macht und reich.
+
+[217]
+sprecher: GESELL
+# zeit: teil 1 0:21:25-0:21:31
+de: Da seh ich deine Frau Mutter kommen, Wird dir jetzt die Begegnung frommen?
+
+[218]
+sprecher: JEDERMANN
+# zeit: teil 1 0:21:31-0:21:36
+de: Drück mich nit gern vor ihr beiseit, Hab aber wahrlich nit viel Zeit.
+
+[219]
+# zeit: teil 1 0:21:36-0:21:42
+de: Geh du, bring mir zurecht die Ding, Indessen ich meinen Gruß darbring.
+
+[220]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:21:48-0:21:52
+de: Bin froh, mein Sohn, daß ich dich seh Geschieht mir so im Herzen weh
+
+[221]
+# zeit: teil 1 0:21:52-0:21:55
+de: Daß über weltlich Geschäftigkeit Dir bleibt für mich geringe Zeit.
+
+[222]
+sprecher: JEDERMANN
+# zeit: teil 1 0:21:55-0:22:01
+de: Die Abendluft ist übler Art Und deine Gesundheit gebrechlich und zart,
+
+[223]
+# zeit: teil 1 0:22:01-0:22:06
+de: Kann dich mit Sorgen nur hier sehn Möchtest nit ins Haus eingehn?
+
+[224]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:22:06-0:22:08
+de: Gehst du dann mit und bleibst daheim?
+
+[225]
+sprecher: JEDERMANN
+# zeit: teil 1 0:22:08-0:22:10
+de: Für diesen Abend kanns nit wohl sein.
+
+[226]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:22:10-0:22:14
+de: So darfst dich nit verdrießen lassen, Daß ich dich halt hier auf der Gassen.
+
+[227]
+sprecher: JEDERMANN
+# zeit: teil 1 0:22:15-0:22:19
+de: Ist mir gar sehr um deine Gesund Vielleicht wir könnten zu anderer Stund
+
+[228]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:22:20-0:22:25
+de: Um meine Gesundheit kein Sorg nit hab, Ich steh mit einem Fuß im Grab.
+
+[229]
+# zeit: teil 1 0:22:25-0:22:29
+de: Mir gehts nit um mein zeitlich Teil, Doch dester mehr ums ewig Heil.
+
+[230]
+# zeit: teil 1 0:22:30-0:22:34
+de: Verziehst du dein Gesicht, mein Sohn, Wenn ich die Red anheb davon?
+
+[231]
+# zeit: teil 1 0:22:34-0:22:39
+de: Und wird die Frag dich recht beschweren, Wenn ich dich mahn, ob deine Seel
+
+[232]
+# zeit: teil 1 0:22:39-0:22:43
+de: Zu Gott gekehrt ist, ihrem Herrn? Trittst hinter dich vor Ungeduld
+
+[233]
+# zeit: teil 1 0:22:43-0:22:47
+de: Und mehrest lieber Sündenschuld, Als in dich gehen ohne Spott
+
+[234]
+# zeit: teil 1 0:22:47-0:22:52
+de: Und recht betrachten deinen Gott? Da doch von heut auf morgen leicht,
+
+[235]
+# zeit: teil 1 0:22:52-0:22:58
+de: Eine Botschaft dich von ihm erreicht Du sollest vor seinen Gerichtstuhl gehen
+
+[236]
+# zeit: teil 1 0:22:58-0:23:02
+de: Und von deinem ganzen Erdenleben Eine klare Rechnung vor ihm geben.
+
+[237]
+sprecher: JEDERMANN
+# zeit: teil 1 0:23:03-0:23:09
+de: Frau Mutter, spotten ist mir fern Doch weiß ich, die Pfaffen drohen halt gern.
+
+[238]
+# zeit: teil 1 0:23:09-0:23:13
+de: Das ist nun einmal ihr Sach in der Welt, Ist abgesehen auf unser Geld,
+
+[239]
+# zeit: teil 1 0:23:14-0:23:18
+de: Damit sies bringen auf ihre Seit, Sie wissens zu fädeln gar gescheit.
+
+[240]
+# zeit: teil 1 0:23:19-0:23:25
+de: Doch kränkts mich wie sie Alten und Kranken In Kopf nichts bringen, als finstre Gedanken.
+
+[241]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:23:26-0:23:32
+de: Die Finsternis ist wo anders dicht, Doch solche Gedanken sind hell und licht.
+
+[242]
+# zeit: teil 1 0:23:33-0:23:37
+de: Wer recht in seinem Leben tut, Den überkommt ein starker Mut
+
+[243]
+# zeit: teil 1 0:23:37-0:23:41
+de: Und ihn erfreut des Todes Stund Darin ihm Seligkeit wird kund.
+
+[244]
+# zeit: teil 1 0:23:42-0:23:46
+de: Oh, wem die Stunde des Tods allweg Recht wohl betrachtet am Herzen läg
+
+[245]
+# zeit: teil 1 0:23:47-0:23:51
+de: Um den braucht einer Mutter Herz Nit Sorgen tragen und üblen Schmerz.
+
+[246]
+sprecher: JEDERMANN
+# zeit: teil 1 0:23:52-0:23:59
+de: Wir sind gute Christen und hören Predig Geben Almosen und sind ledig.
+
+[247]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:23:59-0:24:03
+de: Wie aber, wenn beim Posaunenschall Du von deinen Reichtümern all
+
+[248]
+# zeit: teil 1 0:24:04-0:24:09
+de: Ihm sollst eine klare Rechnung geben Um ewigen Tod oder ewiges Leben?
+
+[249]
+# zeit: teil 1 0:24:09-0:24:16
+de: Mein Sohn, es ist ein arg Ding zu sterben, Doch ärger noch auf ewig verderben.
+
+[250]
+sprecher: JEDERMANN
+# zeit: teil 1 0:24:16-0:24:21
+de: Auf vierzig Jahre bin ich kaum alt, Mich wird eins halt nit mit Gewalt
+
+[251]
+# zeit: teil 1 0:24:21-0:24:23
+de: Von meinen irdischen Freuden schrecken.
+
+[252]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:24:24-0:24:28
+de: Willst du den Kopf in den Sand stecken Und siehst den Tod nit, Jedermann,
+
+[253]
+# zeit: teil 1 0:24:28-0:24:30
+de: Der mag allstund dich treten an?
+
+[254]
+sprecher: JEDERMANN
+# zeit: teil 1 0:24:30-0:24:36
+de: Bin jung im Herzen und wohl gesund Und will mich freuen meine Stund,
+
+[255]
+# zeit: teil 1 0:24:36-0:24:42
+de: Es wird die andere Zeit schon kommen, Wo Buß und Einkehr mir wird frommen.
+
+[256]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:24:43-0:24:47
+de: Das Leben flieht wie Sand dahin, Doch schwer umkehret sich der Sinn.
+
+[257]
+sprecher: JEDERMANN
+# zeit: teil 1 0:24:51-0:24:56
+de: Frau Mutter, mir ist das Reden leid, Hab schon gesagt, hab heut nit Zeit.
+
+[258]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:24:56-0:24:57
+de: Mein lieber Sohn!
+
+[260]
+# zeit: teil 1 0:24:57-0:25:06
+de: Meine Red ist dir verdrießlich sehr, Das macht mich doppelt kummerschwer,
+
+[261]
+# zeit: teil 1 0:25:08-0:25:13
+de: Mein guter Sohn, ich hab ein Ahnen, Ich werd dich nimmer lang ermahnen.
+
+[262]
+# zeit: teil 1 0:25:13-0:25:18
+de: Fall dir zur Last noch kurze Zeit, Weil ich von hier mich bald abscheid.
+
+[263]
+# zeit: teil 1 0:25:18-0:25:23
+de: Doch du bleibst dann allein dahint Und bist mein unberaten Kind.
+
+[264]
+# zeit: teil 1 0:25:23-0:25:28
+de: So sag ich dir halt nur ein Wort, Das dich mit langer Red nit kränk,
+
+[265]
+# zeit: teil 1 0:25:28-0:25:32
+de: Sei deines Herrn Gotts eingedenk. Und auch seiner großen Gnadenspend,
+
+[266]
+# zeit: teil 1 0:25:33-0:25:38
+de: Der sieben heiligen Sakrament. Davon ein jegliches uns frommt
+
+[267]
+# zeit: teil 1 0:25:38-0:25:43
+de: Und unserer Schwäch zu Hilfe kommt Ein jegliches in besonderer Weis
+
+[268]
+# zeit: teil 1 0:25:43-0:25:46
+de: Uns stärket auf dieser Lebensreis.
+
+[269]
+sprecher: JEDERMANN
+# zeit: teil 1 0:25:46-0:25:47
+de: Was soll
+
+[270]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:25:48-0:25:53
+de: Du bist ein stattlicher Mann Und Frauenlieb steht dir wohl an.
+
+[271]
+# zeit: teil 1 0:25:53-0:25:58
+de: Und hat denn unser Erlöser nicht, Der weiß, woran es uns gebricht,
+
+[272]
+# zeit: teil 1 0:25:58-0:26:02
+de: Und alles auf dieser Erden kennt Und alls zu unserem Segen wendt,
+
+[273]
+# zeit: teil 1 0:26:02-0:26:06
+de: Ein Sakrament nit eingesetzt Wodurch was also dich ergetzt
+
+[274]
+# zeit: teil 1 0:26:06-0:26:11
+de: Verwandelt wird und kehret sich um Aus Wollust in ein Heiligtum!
+
+[275]
+# zeit: teil 1 0:26:12-0:26:16
+de: Willst stets in arger Zucht umtreiben Und fremd die heilige Eh dir bleiben?
+
+[276]
+sprecher: JEDERMANN
+# zeit: teil 1 0:26:17-0:26:20
+de: Frau Mutter, die Red ist mir bekannt.
+
+[277]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:26:20-0:26:23
+de: Hat doch dein Herz nit umgewandt.
+
+[278]
+sprecher: JEDERMANN
+# zeit: teil 1 0:26:23-0:26:25
+de: Ist halt noch allweil die Zeit nit da.
+
+[279]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:26:25-0:26:27
+de: Und doch der Tod schon gar so nah.
+
+[280]
+sprecher: JEDERMANN
+# zeit: teil 1 0:26:28-0:26:30
+de: Ich sag nit ja, sag auch nit nein.
+
+[281]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:26:31-0:26:33
+de: So muß ich allweg in Ängsten sein.
+
+[282]
+sprecher: JEDERMANN
+# zeit: teil 1 0:26:33-0:26:35
+de: Auch morgen ist halt noch ein Tag.
+
+[283]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:26:35-0:26:37
+de: Wer weiß, wer den noch sehen mag.
+
+[284]
+sprecher: JEDERMANN
+# zeit: teil 1 0:26:38-0:26:43
+de: Macht euch nit unnütze Beschwerden, Ihr seht mich sicher noch ehlich werden.
+
+[285]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:26:43-0:26:48
+de: Mein guter Sohn, für dieses Wort Will ich dich segnen immerfort,
+
+[286]
+# zeit: teil 1 0:26:48-0:26:53
+de: Sei viel bedankt, daß mir dein Mund So schönen Vorsatz machet kund.
+
+[287]
+sprecher: JEDERMANN
+# zeit: teil 1 0:26:53-0:26:57
+de: Hab nit von heut noch morgen geredt.
+
+[288]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:26:57-0:27:02
+de: Wenn nur dein Wille dagegen nit steht. Einer Mutter Herz ist wohl gestellt
+
+[289]
+# zeit: teil 1 0:27:02-0:27:07
+de: Wo nur ein gutes Wörtlein hinfällt. Dein Vorsatz ist noch klein und schwach,
+
+[290]
+# zeit: teil 1 0:27:07-0:27:13
+de: Zielt doch auf eine heilige Sach Und daß du so geantwort' hast,
+
+[291]
+# zeit: teil 1 0:27:13-0:27:15
+de: Nimmt von der Brust mir schwere Last.
+
+[292]
+sprecher: JEDERMANN
+# zeit: teil 1 0:27:16-0:27:20
+de: Viel gute Nacht, Frau Mutter nun, Ich wünsch, du mögest sänftlich ruhn.
+
+[293]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 1 0:27:22-0:27:29
+de: So will ich, mein lieber guter Sohn, Und ist mir doch als ob ein Ton
+
+[294]
+# zeit: teil 1 0:27:29-0:27:34
+de: Gar schön wie Flöten und Schalmein In deine Worte tön herein!
+
+[295]
+# zeit: teil 1 0:27:35-0:27:39
+de: An solchen Zeichen und Gesicht Mirs dieser Tage nit gebricht.
+
+[296]
+# zeit: teil 1 0:27:40-0:27:46
+de: Ich nehm sie als eine Vermahnung hin, Daß bald ich eine Sterbende bin.
+
+[297]
+sprecher: JEDERMANN
+# zeit: teil 1 0:27:59-0:28:04
+de: Nun hör ich auch ein solch Getön, Sollt also seltsam dies zugehen?
+
+[298]
+# zeit: teil 1 0:28:07-0:28:11
+de: O, nein, das geschieht natürlicher Weis Wie wohl ichs noch nit zu deuten weiß.
+
+[299]
+# zeit: teil 1 0:28:12-0:28:17
+de: Nun aber gehts nit bloß ins Ohr, Tritt auch den Augen was hervor.
+
+[300]
+# zeit: teil 1 0:28:37-0:28:38
+de: Das ist ja meine Buhle wert, Nach der mein Herz schon hart begehrt.
+
+[301]
+# zeit: teil 1 0:28:40-0:28:43
+de: Hat Spielleut mit eine ganze Schar Und kommt mich abzuholen gar.
+
+[302]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:28:44-0:28:54
+de: Wer alls lang auf sich warten läßt Und ist der wertest aller Gäst,
+
+[303]
+# zeit: teil 1 0:28:54-0:28:59
+de: Den muß man mit Zimbeln und Windlicht Abholen und führen zu seiner Pflicht.
+
+[304]
+sprecher: JEDERMANN
+# zeit: teil 1 0:29:00-0:29:04
+de: Du schlägst die Lichter mit eigenem Schein, Deine Red ist süßer als Schalmein,
+
+[305]
+# zeit: teil 1 0:29:06-0:29:10
+de: Ist alls für mich zu dieser Stund Wie Balsam für die offne Wund.
+
+[306]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:29:11-0:29:18
+de: War mir doch, eh ich zu dir trat, Als ob dir jemand nahe tat
+
+[307]
+# zeit: teil 1 0:29:19-0:29:23
+de: Und wär dein helle Stirn und Wangen Von einer Trübnis überhangen.
+
+[308]
+sprecher: JEDERMANN
+# zeit: teil 1 0:29:24-0:29:29
+de: Wie, gelt ich also viel vor dir, Daß du solch Ding erspähst an mir?
+
+[309]
+# zeit: teil 1 0:29:29-0:29:36
+de: So bin ich dir wahrhaftig dann Kein ältlich, unbequemer Mann?
+
+[310]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:29:37-0:29:40
+de: Mit dieser Red geschieht mir weh, Dess' ich zu dir mich nit verseh.
+
+[311]
+# zeit: teil 1 0:29:40-0:29:47
+de: Steh nit auf grüne Buben an, Du bist mein Buhl und lieber Mann.
+
+[312]
+sprecher: JEDERMANN
+# zeit: teil 1 0:29:47-0:29:51
+de: Fühl mich wahrhaftig herzensjung Und selber bubenhaft genung,
+
+[313]
+# zeit: teil 1 0:29:51-0:29:56
+de: Und wenn ich alls kein Bub mehr bin, So zärtlicher ist drum mein Sinn.
+
+[314]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:29:56-0:30:03
+de: Ein Bub liebt frech und ohne Art, Ein Mann ist großmütig und zart.
+
+[315]
+# zeit: teil 1 0:30:03-0:30:11
+de: Hat milde Händ und steten Sinn, Das zieht zu ihm die Frauen hin.
+
+[316]
+sprecher: JEDERMANN
+# zeit: teil 1 0:30:12-0:30:16
+de: Wenn eins gemahnt wär an den Tod Und hätt Melancholie und Not
+
+[317]
+# zeit: teil 1 0:30:16-0:30:21
+de: Und säh auf deine Lieblichkeit, Dem tät sein trübes Denken leid.
+
+[318]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:30:21-0:30:25
+de: Das Wort allein macht mir schon bang, Der Tod ist wie die böse Schlang,
+
+[319]
+# zeit: teil 1 0:30:25-0:30:29
+de: Die unter Blumen liegt verdeckt, Darf niemals werden aufgeweckt.
+
+[320]
+sprecher: JEDERMANN
+# zeit: teil 1 0:30:29-0:30:44
+de: Du Süße, schaff ich dir noch Sorgen? Wir lassen sie unter Blumen verborgen
+
+[321]
+# zeit: teil 1 0:30:44-0:30:50
+de: Und wissen nirgend nichts von Schlangen, Als zweien, die gar hold umfangen.
+
+[322]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:30:51-0:30:56
+de: Wie, wären die mir auch bekannt, Wie werden diese denn genannt?
+
+[323]
+sprecher: JEDERMANN
+# zeit: teil 1 0:30:56-0:31:01
+de: Das sind die lieben Arme dein, In diese sehn ich mich hinein.
+
+[326]
+sprecher: VORSÄNGER
+# zeit: teil 1 0:31:01-0:31:16
+de: Drum blieb er ungemieden Und hat er uns beschieden,
+
+[327]
+# zeit: teil 1 0:31:16-0:31:18
+de: So treten wir heran.
+
+[328]
+sprecher: ALLE
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Wohlauf antreten In fröhlichem Tanz,
+
+[329]
+# zeit: teil 1 0:31:26-0:31:29
+de: Schalmeien, Drommeten Wir sein hier gebeten
+
+[330]
+# zeit: teil 1 0:31:29-0:31:32
+de: Zu Fackeln und Glanz Und kommen mit Tanz.
+
+[331]
+# zeit: teil 1 0:31:34-0:31:36
+de: Wir waren mit Blicken Nit zaghaft und bang,
+
+[332]
+# zeit: teil 1 0:31:38-0:31:41
+de: Nun gehts an ein Drücken Recht nah und gedrang,
+
+[333]
+# zeit: teil 1 0:31:42-0:31:46
+de: Wir wollen uns verstricken Und schlingen den Kranz,
+
+[334]
+# zeit: teil 1 0:31:47-0:31:49
+de: So wollen wir vorrücken, Das ehret den Tanz.
+
+[335]
+# zeit: teil 1 0:31:52-0:31:55
+de: Ein jeder erwähle Mit liebendem Sinn
+
+[336]
+# zeit: teil 1 0:31:55-0:32:00
+de: Und keiner verhehle Seiner Freuden Gewinn.
+
+[337]
+# zeit: teil 1 0:32:01-0:32:02
+de: Wir wollen uns umstricken, Das wärmet das Blut,
+
+[338]
+# zeit: teil 1 0:32:04-0:32:09
+de: So wollen wir vorrücken Mit fröhlichem Mut.
+
+[339]
+sprecher: JEDERMANN
+# zeit: teil 1 0:32:10-0:32:16
+de: Seid allesamt willkommen sehr, Erweist mir heut die letzte Ehr.
+
+[340]
+sprecher: EIN FRÄULEIN
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Daß ist ein sonderlicher Gruß.
+
+[341]
+sprecher: DICKER VETTER
+# zeit: teil 1 0:32:25-0:32:27
+de: Potz Maus, mein Vetter Jedermann, Wie grüßt ihr uns, was ficht euch an?
+
+[342]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:32:27-0:32:29
+de: Was ist dir, was schafft dir Verdruß?
+
+[343]
+sprecher: JEDERMANN
+# zeit: teil 1 0:32:29-0:32:36
+de: Ist unversehens zu Mund so kommen, Ich heiß euch alle recht schön willkommen!
+
+[344]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:32:38-0:32:43
+de: Nehmt, wie der Sinn euch steht, die Plätz! Ihr Buben, reicht Handwasser jetzt!
+
+[345]
+# zeit: teil 1 0:33:08-0:33:10
+de: Was stehst du da und siehst so fremd?
+
+[346]
+sprecher: JEDERMANN
+# zeit: teil 1 0:33:10-0:33:13
+de: Sie sitzen ja alle im Totenhemd!
+
+[347]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:33:16-0:33:17
+de: Was ficht dich an, bist du mir krank?
+
+[348]
+sprecher: JEDERMANN
+# zeit: teil 1 0:33:28-0:33:32
+de: Haha! ein ungereimter Gedank! Ich trink jetzt einen Becher Wein,
+
+[349]
+# zeit: teil 1 0:33:32-0:33:35
+de: Der macht das Hirn von Dämpfen rein.
+
+[351]
+# zeit: teil 1 0:33:35-0:34:03
+de: Ihr Leute, seid ihr auch recht am Ort? Ihr sehet mächtig fremd mir aus.
+
+[352]
+sprecher: MAGERER VETTER
+# zeit: teil 1 0:34:04-0:34:05
+de: Potz Velten, Vetter Jedermann, Wollt Ihr uns wiedrum treiben fort?
+
+[353]
+sprecher: DICKER VETTER
+# zeit: teil 1 0:34:09-0:34:12
+de: Das schafft Ihr nicht so leicht, Potz Maus, Dazu ist Euer Koch zu gut,
+
+[354]
+# zeit: teil 1 0:34:19-0:34:20
+de: Auch geht der Wein recht warm ins Blut, Freu mich, daß ich hier seßhaft bin.
+
+[355]
+sprecher: JEDERMANN
+# zeit: teil 1 0:34:20-0:34:25
+de: Jawohl ... nur bloß ... mir steht zu Sinn, Wie ihr da seid hereingelaufen,
+
+[356]
+# zeit: teil 1 0:34:26-0:34:30
+de: So könnte ich euch alle kaufen Und wiederum verkaufen auch,
+
+[357]
+# zeit: teil 1 0:34:30-0:34:36
+de: Daß es mir nit so nahe ging Als eines Fingernagels Bruch.
+
+[362]
+sprecher: EIN GAST
+# zeit: teil 1 0:34:36-0:34:36
+# GEKÜRZT (prüfen), gestrichen: Ist recht eines reichen Manns Red, Gar überfrech
+de: und aufgebläht.
+
+[363]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:34:54-0:35:07
+de: Dein Blick ist starr und fürchterlich, Für was willst du mich strafen, sprich.
+
+[364]
+sprecher: JEDERMANN
+# zeit: teil 1 0:35:09-0:35:16
+de: Dich strafen, Süße, ist mir fern, Lieb dich gleich meinem Augenstern,
+
+[365]
+# zeit: teil 1 0:35:18-0:35:22
+de: Hab müssen denken von ungefähr Wie deine Miene beschaffen wär,
+
+[366]
+# zeit: teil 1 0:35:22-0:35:27
+de: Wenn dir auf eins zukäm die Kund, Daß ich müßt sterben zu dieser Stund.
+
+[367]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:35:33-0:35:38
+de: Um Christi Willen, was ficht dich an, Mein Buhle traut, mein lieber Mann,
+
+[368]
+# zeit: teil 1 0:35:39-0:35:45
+de: Ich bin bei dir, sieh doch auf mich, Dein bin ich heut und ewiglich.
+
+[369]
+sprecher: JEDERMANN
+# zeit: teil 1 0:35:45-0:35:52
+de: Wenn ich dann spräch: Bleibst du bei mir? Willst dort bei mir sein so wie hier?
+
+[370]
+# zeit: teil 1 0:35:54-0:36:01
+de: Willst mich geleiten nach der Stätte Und teilen mein eiskaltes Bette?
+
+[371]
+# zeit: teil 1 0:36:03-0:36:06
+de: Fielest ohnmächtig mir zu Füßen, So hätte ich meine Frag zu büßen!
+
+[372]
+# zeit: teil 1 0:36:08-0:36:11
+de: Wollt ich trotzdem des Wegs dich locken Tät dir das Blut in Adern stocken,
+
+[373]
+# zeit: teil 1 0:36:11-0:36:16
+de: Wäre mir gedoppelt Marterqual Und Gall und Essig allzumal,
+
+[374]
+# zeit: teil 1 0:36:16-0:36:22
+de: Wenn ich müßt sehen mit eigenen Augen Wie deine süßen Schwür nit taugen
+
+[375]
+# zeit: teil 1 0:36:22-0:36:27
+de: Und wie du lösest deine Händ Aus meinen Händen gar am End
+
+[376]
+# zeit: teil 1 0:36:27-0:36:32
+de: Und deinen Mund von meinem Mund Abtrennest in der letzten Stund.
+
+[377]
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: O weh.
+
+[378]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:36:43-0:36:48
+de: Ihr lieben Vettern und Leut, Mein Liebster ist besonders heut,
+
+[379]
+# zeit: teil 1 0:36:51-0:36:56
+de: Weiß nit, wes ich mich soll versehn, Könnt ihr mit Rat mir nit beistehn?
+
+[380]
+# zeit: teil 1 0:36:56-0:37:00
+de: Er sitzt nit fröhlich und gepaart Und redt von Dingen aus der Art,
+
+[381]
+# zeit: teil 1 0:37:11-0:37:13
+de: Hab nie zuvor ihn so gesehn, Weiß nit was ihm mag sein beschehen!
+
+[382]
+sprecher: MAGERER VETTER
+# zeit: teil 1 0:37:14-0:37:17
+de: Potz Velten, Vetter Jedermann, Habt Ihr leicht die Melancholie?
+
+[383]
+# zeit: teil 1 0:37:18-0:37:20
+de: Wenn nit, was sonsten ficht Euch an?
+
+[384]
+sprecher: DICKER VETTER
+# zeit: teil 1 0:37:22-0:37:26
+de: Kenn das, sitzt hinterwärts der Stirn Ist eine Trockenheit im Hirn
+
+[385]
+# zeit: teil 1 0:37:26-0:37:31
+de: Ist mir von meinem Herrn Vater bekannt Mit ihm wars öfter so bewandt.
+
+[386]
+# zeit: teil 1 0:37:32-0:37:36
+de: Mußt brav eines trinken, mit Vergunst Daß dir der Wein das Hirn aufdunst.
+
+[387]
+sprecher: EIN FRÄULEIN
+# zeit: teil 1 0:37:37-0:37:43
+de: Gehört ein Absud in den Wein Von Nießwurz, Veilchen oder Hanf.
+
+[388]
+sprecher: DICKER VETTER
+# zeit: teil 1 0:37:44-0:37:49
+de: Hier Buben machet heiß den Wein Daß er fast glühender aufdampf
+
+[389]
+# zeit: teil 1 0:37:49-0:37:52
+de: Und tut ein Zimmet und Ingwer ein.
+
+[390]
+sprecher: EIN ANDERES FRÄULEIN
+# zeit: teil 1 0:37:52-0:37:56
+de: Hab sagen hören es gibt einen Stein Den trägt die Schwalbe in ihrem Bauch
+
+[391]
+# zeit: teil 1 0:37:56-0:37:59
+de: Den haben die großen Ärzt im Brauch Heißt Chelidonius.
+
+[392]
+sprecher: MAGERER VETTER
+# zeit: teil 1 0:38:00-0:38:04
+de: Nein Calcedon! Hab öfter reden hören davon.
+
+[393]
+# zeit: teil 1 0:38:04-0:38:06
+de: Ist mächtig gegen die Melancholie.
+
+[394]
+sprecher: EIN DRITTES FRÄULEIN
+# zeit: teil 1 0:38:06-0:38:12
+de: Ich mein, er müßt mit der Sympathie Kuriert sein. Ist giftiger Hauch
+
+[395]
+# zeit: teil 1 0:38:12-0:38:17
+de: Im Spiel hier oder böser Blick. Wär mir mein Liebster also krank.
+
+[396]
+# zeit: teil 1 0:38:17-0:38:19
+de: Ich täts probieren ohne Wank.
+
+[397]
+sprecher: DIE ZWEITE
+# zeit: teil 1 0:38:27-0:38:29
+de: Was tätst probieren?
+
+[398]
+sprecher: DIE DRITTE
+# zeit: teil 1 0:38:32-0:38:34
+de: Ist geheim! Darf in gemeinem Mund nit sein
+
+[399]
+# zeit: teil 1 0:38:35-0:38:36
+de: Verliert sonst seine verborgne Kraft.
+
+[400]
+sprecher: DIE ZWEITE
+# zeit: teil 1 0:38:39-0:38:40
+de: Von wo hast du die Wissenschaft?
+
+[401]
+sprecher: DIE DRITTE
+# zeit: teil 1 0:38:42-0:38:47
+de: Habs halt einmal und gebs nit preis. Sags aber ihr ins Ohren leis.
+
+[402]
+sprecher: EIN GAST
+# zeit: teil 1 0:38:51-0:38:54
+de: Wenn eins halt allzeit lebt zu gut Das schafft ihm ein verdicktes Blut,
+
+[403]
+# zeit: teil 1 0:38:55-0:38:58
+de: Einen armen und beschwerten Mann Käm die Melancholie nit an.
+
+[404]
+sprecher: EIN FRÄULEIN
+# zeit: teil 1 0:38:59-0:39:05
+de: Was heißen sie denn die Spielleut nit Anheben mit Blasen und Geigenstreichen
+
+[405]
+# zeit: teil 1 0:39:07-0:39:09
+de: Davor muß immer der Trübsinn weichen.
+
+[406]
+sprecher: EIN ANDERES FRÄULEIN
+# zeit: teil 1 0:39:09-0:39:12
+de: Wir wollen anheben zu singen was Davon schon öfter einer genaß.
+
+[407]
+sprecher: EIN GAST
+# zeit: teil 1 0:39:14-0:39:16
+de: Darf aber ein züchtig Lied nur sein.
+
+[408]
+sprecher: EIN ANDERER
+# zeit: teil 1 0:39:16-0:39:19
+de: Sie singt nit anders als zart und fein.
+
+[409]
+sprecher: DER EINE GAST
+# zeit: teil 1 0:39:21-0:39:26
+de: Kennt Ihr das Lied, das anhebt so? »In süßen Freuden geht die Zeit«
+
+[410]
+# zeit: teil 1 0:39:27-0:39:31
+de: Davon so dünkt mich müßt einer zur Stund Wenn er es anhört, werden gesund.
+
+[411]
+sprecher: DAS EINE FRÄULEIN
+# zeit: teil 1 0:39:31-0:39:35
+de: Nein lasset doch, sind wir denn Pfaffen? Was soll ein geistlich Lied uns schaffen?
+
+[412]
+sprecher: GAST
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Ist nie und nimmer kein Pfaffenlied Der Türmer singts wenn die Sonn aufzieht.
+
+[413]
+sprecher: DAS EINE FRÄULEIN
+# zeit: teil 1 0:39:42-0:39:44
+de: Ich weiß ein anderes singen wir das.
+
+[414]
+sprecher: DAS ANDERE FRÄULEIN
+# zeit: teil 1 0:39:47-0:39:48
+de: Ei was?
+
+[415]
+sprecher: DER EINE GAST
+# zeit: teil 1 0:39:49-0:39:53
+de: Ei was, wenns regnet ist's naß.
+
+[416]
+sprecher: DAS ANDERE FRÄULEIN
+# zeit: teil 1 0:39:57-0:40:04
+de: »Floret silva undique« »Um meinen Gesellen ist mir weh.«
+
+[417]
+sprecher: DER EINE GAST
+# zeit: teil 1 0:40:04-0:40:11
+de: »Floret silva undique« »Um ihren Gesellen ist ihr weh«.
+
+[418]
+sprecher: DAS GLEICHE FRÄULEIN
+# zeit: teil 1 0:40:25-0:40:31
+de: »Er ist geritten von hinnen« »O weh, wer soll mich minnen!«
+
+[419]
+sprecher: EIN ANDERER GAST
+# zeit: teil 1 0:40:32-0:40:36
+de: »Steht auch der Wald voll grünen Schoß« »Wohin doch ist mein Traugenoß«.
+
+[420]
+sprecher: JEDERMANN
+# zeit: teil 1 0:40:41-0:40:48
+de: Seid fröhlich, Vettern und liebe Gäst, Mir ist nit just recht wohl gewest
+
+[421]
+# zeit: teil 1 0:40:50-0:40:55
+de: Ein Trunk hat mich gemacht gesund Nun grüß ich erst meine Tafelrund.
+
+[422]
+# zeit: teil 1 0:41:03-0:41:08
+de: War mir als läg was auf der Brust, Nun hab ich doppelt Lebenslust
+
+[423]
+# zeit: teil 1 0:41:08-0:41:12
+de: Bin froh daß wir beisammen sein Ist mir ein rechter Freudenwein.
+
+[424]
+# zeit: teil 1 0:41:14-0:41:14
+# GEKÜRZT (prüfen), gestrichen: Schwillt mir das Herz so übervoll Weiß gar nit wie
+de: ichs sagen soll
+
+[425]
+# zeit: teil 1 0:41:19-0:41:22
+de: Sind köstlich Ding doch auf der Welt Ist herrlich gar um uns bestellt.
+
+[426]
+# zeit: teil 1 0:41:22-0:41:37
+de: Ja Lieb und Freundschaft, die zwei sind viel wert Wer die hat, des Herz nit mehr begehrt.
+
+[427]
+# zeit: teil 1 0:41:38-0:41:43
+de: Kommt Wein dazu und Saitenspiel So ist's schon über Maßen viel.
+
+[428]
+# zeit: teil 1 0:41:43-0:41:52
+de: Ich hab Euch recht lieb, Ihr lieben Gäst Ich bitt Euch nützt die Stund aufs Best.
+
+[429]
+# zeit: teil 1 0:41:52-0:41:58
+de: Laßt Eure Kehl nit untätig sein Ein Lied geh aus, wo eingeht der Wein.
+
+[430]
+# zeit: teil 1 0:42:02-0:42:07
+de: Verschränket Eure Stimmen aufs Best Und haltet sänftlich die Liebste fest.
+
+[431]
+# zeit: teil 1 0:42:07-0:42:12
+de: Genützt sei eine schöne Stund Mit Hand und Aug und Herz und Mund!
+
+[432]
+# zeit: teil 1 0:42:14-0:42:18
+de: Ja laßt Euch nit lang gebeten sein Und singt uns eins, lieber Vetter mein.
+
+[433]
+sprecher: DER DICKE VETTER
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Mein dünner Vetter, o weh o weh Nun kommt sein Lied vom kalten Schnee.
+
+[434]
+sprecher: DER DÜNNE VETTER
+# zeit: teil 1 0:43:22-0:43:28
+de: O weh o weh Frau Minne mir ist weh Frau Minne!
+
+[435]
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Greif her wie sehr ich brinne O weh!
+
+[436]
+# zeit: teil 1 0:43:32-0:43:38
+de: Ein kalter kalter Schnee Er müßt vor Glut zerrinnen
+
+[437]
+# zeit: teil 1 0:43:39-0:43:44
+de: Darin das Herz erstickt! Wollt helfen mir Frau Minnen,
+
+[438]
+# zeit: teil 1 0:43:44-0:43:45
+de: Des wär ich hoch beglückt.
+
+[439]
+sprecher: JEDERMANN
+# zeit: teil 1 0:44:07-0:44:19
+de: Was ist das für ein Glockenläuten! Mich dünkt es kann nichts guts bedeuten
+
+[440]
+# zeit: teil 1 0:44:19-0:44:25
+de: Der Schall ist laut und todesbang Schafft mir im Herzen Qual und Drang.
+
+[441]
+# zeit: teil 1 0:44:25-0:44:28
+de: Was läuten Glocken zu dieser Zeit?
+
+[442]
+sprecher: EIN GAST
+# zeit: teil 1 0:44:32-0:44:34
+de: Ist nichts zu hören weit und breit.
+
+[443]
+sprecher: EIN ANDERER
+# zeit: teil 1 0:44:34-0:44:36
+de: Hat einer läuten hören Glocken?
+
+[444]
+sprecher: EIN FRÄULEIN
+# zeit: teil 1 0:44:37-0:44:40
+de: Was Glocken, was wird von Glocken geredt?
+
+[445]
+sprecher: EIN ANDERER
+# zeit: teil 1 0:44:42-0:44:42
+de: Wär eins zu früh zur Morgenmett!
+
+[446]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:44:44-0:44:45
+# GEKÜRZT (prüfen), gestrichen: Euch laßt das Singen nit stocken.
+de: Ich bitt
+
+[447]
+sprecher: EIN GAST
+# zeit: teil 1 0:44:45-0:44:45
+# GEKÜRZT (prüfen), gestrichen: Hat einer von was läuten hören?
+de: Euch
+
+[449]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:44:45-0:44:47
+de: Laßt Euch im Singen doch nit stören.
+
+[450]
+sprecher: JEDERMANN
+# zeit: teil 1 0:44:48-0:44:56
+de: Ich bitt Euch hat alls nichts zu sagen Jetzt hör ichs nimmer ist alls schon gut.
+
+[451]
+sprecher: DICKER VETTER
+# zeit: teil 1 0:44:56-0:45:01
+de: Kommt alls von einem trägen Blut. Ich laß Euch wärmen ein Becherlein.
+
+[452]
+sprecher: JEDERMANN
+# zeit: teil 1 0:45:01-0:45:03
+de: Viel Dank, guter Vetter, laßt nur sein. »Floret silva undique«
+
+[454]
+# zeit: teil 1 0:45:04-0:45:04
+# GEKÜRZT (prüfen), gestrichen: Mein Gott wer ruft da so nach mir? Von wo werd ich gerufen
+de: so?
+
+[455]
+# zeit: teil 1 0:45:47-0:45:48
+de: Des werd ich im Leben nimmer froh.
+
+[456]
+sprecher: GESELL
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Ei, Jedermann, ich bin zur Stell.
+
+[457]
+sprecher: BUHLSCHAFT
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Sieh, Jedermann, doch, dein lieber Gesell.
+
+[458]
+sprecher: JEDERMANN
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Ihr liebe Freundschaft, sagt mir an Wer ruft so gräßlich »Jedermann«?
+
+[459]
+sprecher: DÜNNER VETTER
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Hat müssen grad ins Ohr dir dringen Ein Widerhall von ihrem Singen.
+
+[460]
+sprecher: JEDERMANN
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Nein, nein! in fürchterlicher Weis Und laut und mächtiglich, nit leis
+
+[461]
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: So: Jedermann! und Jedermann! Doch anderster als ich es schaffen kann.
+
+[462]
+# zeit: teil 1 0:46:40-0:46:44
+de: Gar fremd und doch bekannt zugleich Aus welchem höllischen Bereich
+
+[463]
+# zeit: teil 1 0:46:44-0:46:49
+de: Hats müssen also nach mir schreien Des kann ich mich nimmer getrösten, nein!
+
+[464]
+# zeit: teil 1 0:47:00-0:47:08
+de: Jetzt, jetzt! aufs neu, so hört doch an Wie streng sie rufen »Jedermann«!
+
+[465]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:47:09-0:47:09
+de: Ich hör keinen Laut.
+
+[466]
+sprecher: DER DICKE VETTER
+# zeit: teil 1 0:47:10-0:47:12
+de: Ich hör keinen Schall.
+
+[467]
+sprecher: DER DÜNNE VETTER
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Auch nit einen leisen Widerhall.
+
+[468]
+sprecher: GESELL
+# zeit: teil 1 0:47:15-0:47:24
+de: Ist Ohrentrug, siehst nit wohl aus, Soll ich geleiten dich nach Haus?
+
+[469]
+sprecher: JEDERMANN
+# zeit: teil 1 0:47:28-0:47:36
+de: Wie ich auf Euch die Augen heft So kommen mir zurück die Kräft
+
+[470]
+# zeit: teil 1 0:47:36-0:47:40
+de: Ich mein, es könnt ein solches Schrein Kein zweitesmal sich hier anheben.
+
+[471]
+# zeit: teil 1 0:47:41-0:47:48
+de: Tut mir recht wohl der Lichterschein. Sitz nieder mein Gesell hierneben
+
+[472]
+# zeit: teil 1 0:47:49-0:47:54
+de: Und mögen alle lieben Gäst Zulangen und sich ergetzen aufs Best.
+
+[473]
+# zeit: teil 1 0:47:54-0:48:08
+de: Will morgen zu gelegner Zeit Mit einem Arzten Beratung pflegen
+
+[474]
+# zeit: teil 1 0:48:08-0:48:13
+de: Daß solche Zufäll aller wegen Er wohlbedacht mir hält hintan.
+
+[475]
+sprecher: BUHLSCHAFT
+# zeit: teil 1 0:48:15-0:48:18
+de: Mußt mirs versprechen, lieber Mann! Müßt ja vor Angst und Sorg vergehn
+
+[476]
+# zeit: teil 1 0:48:18-0:48:19
+de: Sollt ich dich öftern also sehn.
+
+[477]
+sprecher: JEDERMANN
+# zeit: teil 1 0:48:20-0:48:45
+de: Nun aber sag um Gott, mein Lieb, Was brennen die Lichter also trüb?
+
+[478]
+# zeit: teil 1 0:48:45-0:48:51
+de: Und wer kommt hinter mir heran? Auf Erden schreitet so kein Mann.
+
+[479]
+sprecher: TOD
+# zeit: teil 1 0:48:53-0:49:01
+de: Ei Jedermann! ist so fröhlich dein Mut? Hast deinen Schöpfer ganz vergessen?
+
+[480]
+sprecher: JEDERMANN
+# zeit: teil 1 0:49:04-0:49:08
+de: Was fragst um das zu dieser Stund? Bekümmerts dich? wer bist? was solls?
+
+[481]
+sprecher: TOD
+# zeit: teil 1 0:49:09-0:49:12
+de: Von deines Schöpfers Majestät Bin ich nach dir ausgesandt
+
+[482]
+# zeit: teil 1 0:49:12-0:49:15
+de: Und das in Eil: drum steh ich da.
+
+[483]
+sprecher: JEDERMANN
+# zeit: teil 1 0:49:16-0:49:23
+de: Wie, ausgesandt nach mir? Dem möchte wohl so sein. Ei ja.
+
+[484]
+sprecher: TOD
+# zeit: teil 1 0:49:24-0:49:31
+de: Denn ob du ihm gibst wenig Ehr In der himmlischen Sphär denkt er dein
+
+[485]
+# zeit: teil 1 0:49:33-0:49:38
+de: In welcher Weis, das soll dir gleich gemeldet sein.
+
+[486]
+sprecher: JEDERMANN
+# zeit: teil 1 0:49:39-0:49:42
+de: Was will mein Gott von mir?
+
+[487]
+sprecher: TOD
+# zeit: teil 1 0:49:42-0:49:49
+de: Das will ich dich weisen. Abrechnung will er halten mit dir. Unverweilt!
+
+[488]
+sprecher: JEDERMANN
+# zeit: teil 1 0:49:50-0:49:57
+de: Ganz und gar bin ich unbereit Für solch ein Rechnung legen.
+
+[489]
+# zeit: teil 1 0:49:58-0:50:06
+de: Müßt ich das tun, da käm ich in Not Auch kenn ich dich nit, was bist du für ein Bot?
+
+[490]
+sprecher: TOD
+# zeit: teil 1 0:50:07-0:50:17
+de: Ich bin der Tod, ich scheu keinen Mann Tret jeglichen an und verschone keinen.
+
+[491]
+sprecher: JEDERMANN
+# zeit: teil 1 0:50:19-0:50:24
+de: Was? keine Frist willst du mir geben Und überfällst eins ungewarnt
+
+[492]
+# zeit: teil 1 0:50:24-0:50:32
+de: Gar mitten drin im besten Leben Gotts Blut! das ist kein ehrlich Spiel
+
+[493]
+# zeit: teil 1 0:50:33-0:50:40
+de: Damit erwirbst dir Ruhm nit viel Denn daß ichs nur sag, bin nit bereit,
+
+[494]
+# zeit: teil 1 0:50:40-0:50:47
+de: Mein Schuldbuch auch ist nit so weit Hätt ich für mich so zehn, zwölf Jahr
+
+[495]
+# zeit: teil 1 0:50:47-0:50:53
+de: Ich wollt es in der Ordnung han Daß keine Furcht mich gienget an
+
+[498]
+sprecher: TOD
+# zeit: teil 1 0:50:57-0:50:57
+# GEKÜRZT (prüfen), gestrichen: Hie hilft kein Weinen und kein Beten
+de: Die Reis mußt alsbald antreten.
+
+[499]
+sprecher: JEDERMANN
+# zeit: teil 1 0:51:13-0:51:16
+de: O Gott der Gnaden auf himmlischen Thron Erbarm dich meiner schweren Not
+
+[500]
+# zeit: teil 1 0:51:16-0:51:21
+de: Wird mir zum Gefährten für diesen Weg Kein anderer als du bestellt?
+
+[501]
+# zeit: teil 1 0:51:22-0:51:27
+de: Soll ich aus dieser Erdenwelt Hinaus, und kein Geleite haben?
+
+[502]
+# zeit: teil 1 0:51:30-0:51:36
+de: Und war doch hier niemals allein, Mußt allerwegen gesellig sein.
+
+[503]
+sprecher: TOD
+# zeit: teil 1 0:51:37-0:51:42
+de: Nun ist Geselligkeit am End Ring nit vergebner Weis die Händ
+
+[504]
+# zeit: teil 1 0:51:46-0:51:52
+de: Schleun dich, jetzt gehts vor Gottes Thron Dort empfängest deinen Lohn.
+
+[505]
+# zeit: teil 1 0:51:55-0:52:03
+de: Wie, hat dich Narren wollen bedünken Das Erdengut und dies dein Leben
+
+[506]
+# zeit: teil 1 0:52:03-0:52:05
+de: Wäre dir alles zu Eigen gegeben?
+
+[507]
+sprecher: JEDERMANN
+# zeit: teil 1 0:52:06-0:52:11
+de: So war ich vermeinend, wahrhaftig und ja.
+
+[508]
+sprecher: TOD
+# zeit: teil 1 0:52:14-0:52:19
+de: Nichts da, war alls dir nur geliehen. Bist du dahin erbts einen andern
+
+[509]
+# zeit: teil 1 0:52:22-0:52:25
+de: Und über eine Weil schlägt dem seine Stund Und er muß alles hier lassen und wandern.
+
+[510]
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Ich komm halt schnell.
+
+[511]
+sprecher: JEDERMANN
+# zeit: teil 1 0:52:26-0:52:32
+de: Nur einen Tag! Nur diese Nacht bis Sonnaufgehn
+
+[512]
+# zeit: teil 1 0:52:33-0:52:38
+de: Das ich mit Reu mög in mich gehn Und hören auf des Priesters Lehr
+
+[513]
+# zeit: teil 1 0:52:39-0:52:42
+de: Und bessern mich nach deinem Begehr.
+
+[514]
+sprecher: TOD
+# zeit: teil 1 0:52:47-0:52:51
+de: Dergleichen wird von mir nit erbeten, Wo ich einen Mann tu antreten
+
+[515]
+# zeit: teil 1 0:52:52-0:53:00
+de: Den schlag ich auf sein Herz mit Macht Wird vorher kein Anzeig beigebracht.
+
+[516]
+sprecher: JEDERMANN
+# zeit: teil 1 0:53:01-0:53:08
+de: O weh! Nun ist wohl Weinens Zeit!
+
+[517]
+sprecher: TOD
+# zeit: teil 1 0:53:09-0:53:09
+de: Mit Weinen wird nur Zeit vertan.
+
+[518]
+sprecher: JEDERMANN
+# zeit: teil 1 0:53:13-0:53:21
+de: Weh über mich was heb ich an Hätt ich ein ledig Stündlein Zeit
+
+[519]
+# zeit: teil 1 0:53:21-0:53:23
+de: Mir zu gewinnen ein Geleit. Daß ich nicht mutterkindallein
+
+[520]
+# zeit: teil 1 0:53:24-0:53:26
+de: Vor meinem Richter müßte sein.
+
+[521]
+sprecher: TOD
+# zeit: teil 1 0:53:30-0:53:38
+de: Meinst du, daß solches dir gewinnst? Ich sag sie weigern dir den Dienst.
+
+[522]
+sprecher: JEDERMANN
+# zeit: teil 1 0:53:40-0:53:48
+de: Nur nit allein vor das Gericht! Nur Redens und Ratens ein Stündlein Zeit
+
+[523]
+# zeit: teil 1 0:53:48-0:53:51
+de: Um Christi Gotts Barmherzigkeit!
+
+[524]
+sprecher: TOD
+# zeit: teil 1 0:54:00-0:54:10
+de: Meinshalb, ich tret dir aus dem Gesicht, Nur merk vertu nit diese Frist
+
+[525]
+# zeit: teil 1 0:54:11-0:54:16
+de: Und nütz sie klüglich als ein Christ.
+
+[526]
+sprecher: JEDERMANN
+# zeit: teil 1 0:54:36-0:54:42
+de: Mein guter Gesell, du weißts
+
+[527]
+sprecher: GESELL
+# zeit: teil 1 0:54:44-0:54:51
+de: Ich weiß. War nit fünf Schritt weit, Jedermann!
+
+[528]
+# zeit: teil 1 0:54:51-0:54:56
+de: Wie dich der Tod hat treten an! Und hab Euch reden hören alls
+
+[529]
+# zeit: teil 1 0:54:58-0:55:06
+de: Schlägt mir das Herz bis an den Hals! Ein froher Mann und kerngesund
+
+[530]
+# zeit: teil 1 0:55:06-0:55:13
+de: Das warst du bis zu dieser Stund Nun kommt mich schier das Weinen an
+
+[531]
+# zeit: teil 1 0:55:13-0:55:15
+de: Wenn ich dich anschau, Jedermann.
+
+[532]
+sprecher: JEDERMANN
+# zeit: teil 1 0:55:15-0:55:17
+de: Hab vielen Dank, mein guter Gesell.
+
+[533]
+sprecher: GESELL
+# zeit: teil 1 0:55:23-0:55:30
+de: Was dir noch Not tut, sag du schnell.
+
+[534]
+sprecher: JEDERMANN
+# zeit: teil 1 0:55:33-0:55:39
+de: Du bist mir wahrhaft ein guter Freund Dich hab ich allzeit treu befunden.
+
+[535]
+sprecher: GESELL
+# zeit: teil 1 0:55:40-0:55:47
+de: Und sollst mich finden zu allen Stunden. Denn glaub du mir, ging deine Reis
+
+[536]
+# zeit: teil 1 0:55:47-0:55:54
+de: Geradewegs hinab zur Höll Hie fändest du den Gefährten zur Stell.
+
+[537]
+sprecher: JEDERMANN
+# zeit: teil 1 0:55:55-0:55:59
+de: Gott steh mir bei du lieber Mann Daß ichs um dich verdienen kann.
+
+[538]
+sprecher: GESELL
+# zeit: teil 1 0:56:00-0:56:04
+de: Ist von Verdienen nit die Sprach, Wär mir die allergrößte Schmach
+
+[539]
+# zeit: teil 1 0:56:04-0:56:09
+# PRÜFEN: liegt am Wechsel Teil 1 / Teil 2, Aufnahme dort lückenhaft?
+de: Wollt ichs mit dem Mund mich unterwinden Und sollt man in Taten mich lässig finden.
+
+[540]
+sprecher: JEDERMANN
+# PRÜFEN: liegt am Wechsel Teil 1 / Teil 2, Aufnahme dort lückenhaft?
+de: Mein Freund!
+
+[541]
+sprecher: GESELL
+# PRÜFEN: liegt am Wechsel Teil 1 / Teil 2, Aufnahme dort lückenhaft?
+de: Sprich frei, tu auf den Mund Muß alls mir werden offenbart
+
+[542]
+# PRÜFEN: liegt am Wechsel Teil 1 / Teil 2, Aufnahme dort lückenhaft?
+de: Ich steh bei dir bis zur letzten Stund Recht nach guter Gesellen Art.
+
+[543]
+# PRÜFEN: liegt am Wechsel Teil 1 / Teil 2, Aufnahme dort lückenhaft?
+de: Dein Jammer geht mir mächtig nah Soll alles was aufs Herz dir druckt
+
+# ===== Teil 2, 0:00:00–0:10:00: ungestrichen, wird nicht getestet =====
+
+[544]
+# zeit: teil 2 0:00:00-0:00:03
+de: Von diesem ganzen Erdenwesen Von mir getreulich sein verwesen.
+
+[545]
+# zeit: teil 2 0:00:06-0:00:15
+de: Sag, ist dir von etlichen Leids getan? Sie sollen ihre Strafen han,
+
+[546]
+# zeit: teil 2 0:00:16-0:00:22
+de: Von meiner Hand mit scharfem Eisen Und müßt ich darüber ins Gras beißen!
+
+[547]
+sprecher: JEDERMANN
+# zeit: teil 2 0:00:23-0:00:25
+de: Ist nit um dies mir, bei Gotts Blut!
+
+[548]
+sprecher: GESELL
+# zeit: teil 2 0:00:28-0:00:35
+de: Es geht dir um dein Geld und Gut Das schafft dir große Sorgenlast,
+
+[549]
+# zeit: teil 2 0:00:36-0:00:39
+de: Daß keine Leibeserben hast.
+
+[550]
+sprecher: JEDERMANN
+# zeit: teil 2 0:00:41-0:00:43
+de: Nein, Lieber, nein!
+
+[551]
+sprecher: GESELL
+# zeit: teil 2 0:00:43-0:00:48
+de: Braucht nit viel Wort Bei mir ist dein Vertraun am Ort
+
+[552]
+# zeit: teil 2 0:00:50-0:00:57
+de: Der Kaufbrief da ist wohl verwahrt Dir ist um deine Freundin zart
+
+[553]
+# zeit: teil 2 0:00:58-0:01:03
+de: Daß deines Reichtums auf sie komm Soviel als ihr auf immer fromm.
+
+[554]
+sprecher: JEDERMANN
+# zeit: teil 2 0:01:04-0:01:07
+de: Nein, Lieber Guter hör mich an.
+
+[555]
+sprecher: GESELL
+# zeit: teil 2 0:01:07-0:01:10
+de: Spar dir die Reden Jedermann Bist ohne viel von mir verstanden.
+
+[556]
+sprecher: JEDERMANN
+# zeit: teil 2 0:01:10-0:01:16
+de: Ach! ganz was anders schafft mir Qual Viel näheres, mein guter Gesell!
+
+[557]
+sprecher: GESELL
+# zeit: teil 2 0:01:17-0:01:24
+de: Heraus damit, laß hören schnelle Merk Freundes Mund tröst allemal.
+
+[558]
+sprecher: JEDERMANN
+# zeit: teil 2 0:01:25-0:01:26
+de: Ja du mein Freund!
+
+[559]
+sprecher: GESELL
+# zeit: teil 2 0:01:28-0:01:32
+de: Willst mich nit weisen? Könnt sein dir blieb sonst nit die Zeit.
+
+[560]
+sprecher: JEDERMANN
+# zeit: teil 2 0:01:34-0:01:37
+de: O weh, das wär mir bitter leid.
+
+[561]
+sprecher: GESELL
+# zeit: teil 2 0:01:38-0:01:42
+de: Sag deine Sach! Frisch Jedermann. Wo bliebe unsre Freundschaft dann?
+
+[562]
+sprecher: JEDERMANN
+# zeit: teil 2 0:01:42-0:01:57
+de: Wenn ich dir tät mein Herz aufschließen Und du, du kehrtest den Rücken mir
+
+[563]
+# zeit: teil 2 0:01:58-0:02:01
+de: Und ließest dich meine Red verdrießen Des hätte ich wohl zehnfach Gram und Weh!
+
+[564]
+sprecher: GESELL
+# zeit: teil 2 0:02:02-0:02:08
+de: Herr, wie ich zu Euch gesprochen eh So will ich tun.
+
+[565]
+sprecher: JEDERMANN
+# zeit: teil 2 0:02:09-0:02:16
+de: So dank dir Gott. Mir ist befohlen mich fortzuheben
+
+[566]
+# zeit: teil 2 0:02:17-0:02:23
+de: Der Weg ist weit und voll Beschwer Und was dann kommt, noch weit mehr,
+
+[567]
+# zeit: teil 2 0:02:23-0:02:29
+de: Denn ich soll eine Rechnung geben Von meinem Reichtum und all meinem Leben
+
+[568]
+# zeit: teil 2 0:02:29-0:02:39
+de: Vor meinem Schöpfer und höchsten Richter! Drum also komm mit mein guter Gesell
+
+[569]
+# zeit: teil 2 0:02:39-0:02:41
+de: Wie dus versprochen hast zur Stell.
+
+[570]
+sprecher: GESELL
+# zeit: teil 2 0:02:44-0:02:55
+de: Ei ja, das ist schon eine Sach Versprechen und brechen, daß wär mir Schmach
+
+[571]
+# zeit: teil 2 0:02:55-0:02:56
+de: Daran nur denken macht mir heiß.
+
+[572]
+sprecher: JEDERMANN
+# zeit: teil 2 0:02:58-0:02:58
+de: O du!
+
+[573]
+sprecher: GESELL
+# zeit: teil 2 0:03:02-0:03:08
+de: Doch sollt ich antreten die Reis Da heißt es sich beraten und gut.
+
+[574]
+sprecher: JEDERMANN
+# zeit: teil 2 0:03:08-0:03:15
+de: Was? sprachest doch auf jeglicher Straßen Wolltest nicht lebend noch tot mich verlassen,
+
+[575]
+# zeit: teil 2 0:03:15-0:03:17
+de: Und wär es geraden Wegs zur Höll.
+
+[576]
+sprecher: GESELL
+# zeit: teil 2 0:03:18-0:03:25
+de: Richtig, so war meine Red, Hand aufs Herz! Aber die Wahrheit zu vermelden
+
+[577]
+# zeit: teil 2 0:03:25-0:03:31
+de: Ist jetzo nicht Zeit für dergleichen Scherz. Ist fast bereits ernsthaft die Sachlag.
+
+[578]
+# zeit: teil 2 0:03:32-0:03:40
+de: Und dann, wenn wir die Reis wollten antreten Wann kämen wir wiederum hierher?
+
+[579]
+# zeit: teil 2 0:03:44-0:03:45
+de: Ei, gib doch Antwort.
+
+[580]
+sprecher: JEDERMANN
+# zeit: teil 2 0:03:49-0:03:52
+de: Nimmermehr. Nimmermehr bis an den jüngsten Tag.
+
+[581]
+sprecher: GESELL
+# zeit: teil 2 0:03:54-0:03:59
+de: Dann bei Gotts Tod bleib ich hintan Wenn in dem Sinn die Meldung beschah,
+
+[582]
+# zeit: teil 2 0:03:59-0:04:01
+de: Dann stehts, daß ich die Reis nit tu.
+
+[583]
+sprecher: JEDERMANN
+# zeit: teil 2 0:04:02-0:04:03
+de: Nit tust?
+
+[584]
+sprecher: GESELL
+# zeit: teil 2 0:04:03-0:04:15
+de: Nein, alsdann bleib ich am Ort. Ich sag dir, wie mir ist zu Sinn
+
+[585]
+# zeit: teil 2 0:04:16-0:04:20
+de: Du weißt, daß ich freimütig bin. Itzt stehts, daß ich die Reis nit tu
+
+[586]
+# zeit: teil 2 0:04:26-0:04:28
+de: Um keiner lebenden Seel fürwahr Auch nit um meines Herrn Vaters Lieb
+
+[587]
+# zeit: teil 2 0:04:28-0:04:30
+de: Gott schenk ihm ansonsten die ewige Ruh.
+
+[588]
+sprecher: JEDERMANN
+de: Um Gott! Hast mir was anders versprochen!
+
+[589]
+sprecher: GESELL
+de: Weiß wohl. Und ist recht in Treuen beschehn Und so du wolltest was anders begehn
+
+[590]
+de: Mit Frauen was Gutes in Kumpanei Oder was es sonsten sei
+
+[591]
+de: Solltest an deiner Seiten mich sehn So lange Gott läßt einen hellen Tag sein
+
+[592]
+de: Und auch des Nachts bei Fackelschein. Das sag ich in Treuen!
+
+[593]
+sprecher: JEDERMANN
+# zeit: teil 2 0:04:32-0:04:38
+de: O deiner bedarf ich jetzt gar sehr Jetzt heißt es: Gesell gedenke mein.
+
+[594]
+sprecher: GESELL
+# zeit: teil 2 0:04:43-0:04:46
+de: Ob wir Genossen waren, ob nit Hinfort tu ich mit dir keinen Schritt.
+
+[595]
+sprecher: JEDERMANN
+# zeit: teil 2 0:04:56-0:05:01
+de: So bitt ich dich, nimm soviel auf dich Um Christi Gotts Barmherzigkeit
+
+[596]
+# zeit: teil 2 0:05:04-0:05:07
+de: Und gib mir tröstliches Geleit Bis vor die Stadt.
+
+[597]
+sprecher: GESELL
+# zeit: teil 2 0:05:07-0:05:10
+de: Ich tu dirs nit, Setz einen Fuß nit vor den andern
+
+[598]
+# zeit: teil 2 0:05:10-0:05:14
+de: Nit um ein neues Feierkleid Ließest du dir ein wenig Zeit,
+
+[599]
+# zeit: teil 2 0:05:14-0:05:20
+de: So wollt ich dich nit allein lassen stehn Nun aber kann ich nit harren bei dir.
+
+[600]
+# zeit: teil 2 0:05:22-0:05:29
+de: So geb dir Gott eine schleunige Fahrt Dahin recht sänftlich in guter Art
+
+[601]
+# zeit: teil 2 0:05:29-0:05:31
+de: Muß eilends jetzt meines Weges gehn.
+
+[602]
+sprecher: JEDERMANN
+# zeit: teil 2 0:05:31-0:05:35
+de: Wohin Gesell? Willst mich verlassen ganz und gar?
+
+[603]
+sprecher: GESELL
+# zeit: teil 2 0:05:38-0:05:39
+de: Wohl, wohl. Gott nehm deiner Seelen wahr.
+
+[604]
+sprecher: JEDERMANN
+# zeit: teil 2 0:05:42-0:05:53
+de: Leb wohl, mein Freund, um dich wird mir mein Herz arg schwer, Leb immer wohl, dich seh ich nun auch nimmermehr.
+
+[605]
+sprecher: GESELL
+# zeit: teil 2 0:05:55-0:06:11
+de: Leb wohl, auch Jedermann, leb wohl am End, gib mir die Hand, Ja, Scheiden tut recht weh, das hab ich jetzt erkannt.
+
+[606]
+sprecher: JEDERMANN
+# zeit: teil 2 0:06:26-0:06:38
+de: O weh, wohin soll ich nun um Hilf in der Welt. War mein Gesell, solang ich fröhlich war
+
+[607]
+# zeit: teil 2 0:06:39-0:06:53
+de: Nun trägt er wenig Leid um mich ganz unverstellt. Hab eh und immer was reden hören
+
+[608]
+# zeit: teil 2 0:06:53-0:06:57
+de: Das ging mir aber gar nit nah Bis heute, da mir das geschah.
+
+[609]
+# zeit: teil 2 0:06:57-0:07:05
+de: Es hieß: So lang einer im Glück ist Der hat Freunde die Menge,
+
+[610]
+# zeit: teil 2 0:07:05-0:07:10
+de: Doch wenn ihm das Glück den Rücken kehrt, Dann verläuft sich das Gedränge.
+
+[611]
+# zeit: teil 2 0:07:11-0:07:20
+de: O weh, so siehet das nun aus Schnürt mir die Kehl vor Angst und Graus.
+
+[612]
+# zeit: teil 2 0:07:32-0:07:39
+de: Da stehen meine Blutsfreunde ja, Vielliebe Vettern bleibt mir nah.
+
+[613]
+# zeit: teil 2 0:07:39-0:07:45
+de: Ihr seid wahrhaftig recht am Ort, Weiß auf der Welt kein schöner Wort
+
+[614]
+# zeit: teil 2 0:07:45-0:07:51
+de: Als dieses: Art läßt nicht von Art, Das wird von Euch heut recht gewahrt,
+
+[615]
+# zeit: teil 2 0:07:52-0:07:56
+de: Da ihr in dieser schweren Stund Mein Beiständ seid mit Hand und Mund.
+
+[616]
+sprecher: DICKER VETTER
+de: Geruhig Blut, mein Vetter Jedermann, Nur ruhig Blut, das ist alls, was ich sagen kann.
+
+[617]
+sprecher: JEDERMANN
+# zeit: teil 2 0:08:04-0:08:06
+de: Ihr lasset mich auch nit
+
+[618]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:08:06-0:08:09
+de: Nur ruhig Blut Ist gar von Lassen nit die Sprach,
+
+[619]
+# zeit: teil 2 0:08:09-0:08:11
+de: In Stich euch lassen, das wär uns Schmach.
+
+[620]
+sprecher: DÜNNER VETTER
+# zeit: teil 2 0:08:11-0:08:18
+de: Euch widerfahr so Liebes wie Leides, Mit euch zu teilen begehren wir beides.
+
+[621]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:08:18-0:08:22
+de: Ja, wie gesagt – – ei freilich ja! Ihr seht wir stehn euch treulich nah.
+
+[622]
+sprecher: JEDERMANN
+# zeit: teil 2 0:08:23-0:08:26
+de: O vielen Dank, ihr Blutsfreunde mein.
+
+[623]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:08:26-0:08:28
+de: Da wir doch Anverwandte sein!
+
+[624]
+sprecher: JEDERMANN
+# zeit: teil 2 0:08:29-0:08:35
+de: Ihr habt gesehn, es kam ein Bot, Der kam auf hohen Königs Gebot.
+
+[625]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:08:36-0:08:41
+de: Ja, – – ich weiß, Vetter Jedermann Die Sach ist eben so bewandt,
+
+[626]
+# zeit: teil 2 0:08:41-0:08:43
+de: Daß ich in der nichts machen kann.
+
+[627]
+sprecher: JEDERMANN
+# zeit: teil 2 0:08:43-0:08:46
+de: Er hieß einer Fahrt mich unterwinden.
+
+[628]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:08:46-0:08:47
+de: Ja, wie gesagt
+
+[629]
+sprecher: JEDERMANN
+# zeit: teil 2 0:08:47-0:08:48
+de: Von dieser Fahrt
+
+[630]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:08:48-0:08:50
+de: Nun, wie gesprochen, Art läßt nicht von Art!
+
+[631]
+sprecher: JEDERMANN
+# zeit: teil 2 0:08:50-0:08:57
+de: Von dieser Fahrt, das weiß ich wohl, Werd ich nimmer zurücke finden.
+
+[632]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:08:58-0:09:01
+de: Ei nimmer! Ja, wo halt nichts ist, Da hat der Kaiser 's Recht verloren!
+
+[633]
+sprecher: JEDERMANN
+# zeit: teil 2 0:09:03-0:09:05
+de: Mein Vetter, hörtet ihr, was ich sprach?
+
+[634]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:09:06-0:09:07
+de: Ihr redet nit zu tauben Ohren.
+
+[635]
+sprecher: DÜNNER VETTER
+# zeit: teil 2 0:09:08-0:09:10
+de: Ei, nein, wahrhaftig nit, Gotts Not.
+
+[636]
+sprecher: JEDERMANN
+# zeit: teil 2 0:09:10-0:09:12
+de: Ich werd da nimmer zurücke finden.
+
+[637]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:09:14-0:09:16
+de: Habt ihr auch richtig verstanden den Bot?
+
+[638]
+sprecher: JEDERMANN
+# zeit: teil 2 0:09:17-0:09:18
+de: Ich ihn?
+
+[639]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:09:18-0:09:21
+de: Die Red und den Verstand Habt ihr das richtig wohl gefaßt?
+
+[640]
+sprecher: JEDERMANN
+# zeit: teil 2 0:09:22-0:09:23
+de: Ob ich?
+
+[641]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:09:23-0:09:25
+de: Das war schon, daß ich sag Ein recht ein ungebetner Gast.
+
+[642]
+# zeit: teil 2 0:09:28-0:09:29
+de: Hm, Vetter.
+
+[643]
+sprecher: DÜNNER VETTER
+# zeit: teil 2 0:09:29-0:09:31
+de: Ja, ich mein, Gott seis geklagt
+
+[644]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:09:32-0:09:36
+de: So meint ihr auch wie ich? Ja, wie gesagt Ja, Gott befohlen, Vetter Jedermann,
+
+[645]
+# zeit: teil 2 0:09:37-0:09:38
+de: Da habt ihr alles, was ich sagen kann.
+
+[646]
+sprecher: JEDERMANN
+# zeit: teil 2 0:09:38-0:09:40
+de: Ihr Vettern, bleibet, hört mich an!
+
+[647]
+sprecher: DÜNNER VETTER
+# zeit: teil 2 0:09:41-0:09:44
+de: Hast du vielleicht noch ein Begehr? Sprich kühnlich, Vetter Jedermann.
+
+[648]
+sprecher: JEDERMANN
+# zeit: teil 2 0:09:45-0:09:51
+de: Ich muß dort eine Rechnung legen Und hab einen Feind, der allerwegen
+
+[649]
+# zeit: teil 2 0:09:51-0:09:54
+de: Mir will in meinen Weg treten O hört mich an! mit großer Stärken.
+
+[650]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:09:55-0:09:57
+de: Was denn für Rechnung, sagt doch an.
+
+[651]
+sprecher: JEDERMANN
+# zeit: teil 2 0:09:58-0:10:04
+de: Von all meinen irdischen Werken: Wie ich meine Tag hab hinbracht
+
+# ===== Ende Teil 2 =====
+
+[652]
+# zeit: teil 2 0:10:06-0:10:09
+de: Und was ich Arges hab getan Die Jahr all bei Tag und Nacht
+
+[653]
+# zeit: teil 2 0:10:15-0:10:17
+de: Drum seid um Christi willen gebeten Und helft mir meine Sach vertreten.
+
+[654]
+sprecher: DÜNNER VETTER
+# zeit: teil 2 0:10:18-0:10:23
+de: Was, dorthin? Geht es euch auf das! Nein, Jedermann, da geh ich nit
+
+[655]
+# zeit: teil 2 0:10:23-0:10:28
+de: Kannst mich nit zum Geleiter kriegen! Wollt lieber in einm finstern Gelaß
+
+[656]
+# zeit: teil 2 0:10:28-0:10:32
+de: Bei Wasser und Brot zehn Jahre liegen.
+
+[657]
+sprecher: JEDERMANN
+# zeit: teil 2 0:10:35-0:10:40
+de: Oh, daß ich nit geboren wär Nun werd ich fröhlich nimmermehr,
+
+[658]
+# zeit: teil 2 0:10:40-0:10:41
+de: Wenn ihr mich da verlasset dann.
+
+[659]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:10:42-0:10:47
+de: Ei Mann! Was denn! Sei du fröhlich Mann! Nimm dich und fang nit Jammerns an!
+
+[660]
+# zeit: teil 2 0:10:48-0:10:54
+de: Nur eins mußt dir gesagt sein lassen Mich bringst einmal nit in die Gassen.
+
+[661]
+sprecher: JEDERMANN
+# zeit: teil 2 0:10:55-0:10:59
+de: Mein Vetter willst nit mit mir gehn?
+
+[662]
+sprecher: DÜNNER VETTER
+# zeit: teil 2 0:11:00-0:11:05
+# GEKÜRZT (prüfen), gestrichen: Tod, Krampf in den Zehen
+de: Hab jetzt, Gotts Ist ein arg Übel, Jedermann
+
+[663]
+# zeit: teil 2 0:11:05-0:11:07
+de: Das fällt mich unversehens an.
+
+[664]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:11:07-0:11:16
+de: Uns wirst nit verführen, das laß nur sein Doch hab ich ein schön gut Kind daheim
+
+[665]
+# zeit: teil 2 0:11:16-0:11:20
+de: Die mächtig gern auf Reisen geht Wenn die dir zu Gesichte steht,
+
+[666]
+# zeit: teil 2 0:11:20-0:11:27
+de: Die geb ich dir in guter Art, Leicht, daß sie mit dir geht auf deine Fahrt.
+
+[667]
+sprecher: JEDERMANN
+# zeit: teil 2 0:11:27-0:11:34
+de: Nein, zeig mir an, weß Sinnes du bist Ob ich in meiner ärgsten Pein
+
+[668]
+# zeit: teil 2 0:11:34-0:11:40
+de: Von dir soll dran gegeben sein, Ob du willst mit mir gehn oder dahinten bleiben.
+
+[669]
+# zeit: teil 2 0:11:40-0:11:42
+de: Das ist alles, was ich wissen muß.
+
+[670]
+sprecher: DICKER VETTER
+# zeit: teil 2 0:11:43-0:11:47
+de: Dahinten bleiben und ein'n schönen Gruß Auf Wiedersehen ein andermal.
+
+[671]
+sprecher: JEDERMANN
+# zeit: teil 2 0:11:51-0:11:55
+de: Ach Jesus, ist das aller Dinge End, Versprochen haben sie mir gar viel,
+
+[672]
+# zeit: teil 2 0:11:55-0:11:55
+# GEKÜRZT (prüfen), gestrichen: Vom Halten lassen ihre Händ.
+de: sie
+
+[673]
+sprecher: DÜNNER VETTER
+# zeit: teil 2 0:11:55-0:12:03
+# GEKÜRZT (prüfen), gestrichen: Es ist nicht üblich in solcher Weis
+de: Die Leut zu beschicken zu einer Reis
+
+[674]
+# zeit: teil 2 0:12:04-0:12:08
+de: Dergleichen Anmutung ist nit zart Und hat mir keine rechte Art.
+
+[675]
+# zeit: teil 2 0:12:08-0:12:13
+de: Hast deiner leibeignen Knecht genug Die magst dazu aufbieten mit Fug.
+
+[676]
+# zeit: teil 2 0:12:13-0:12:15
+de: Aber die lieben Verwandten dein, Sollten da zu wert dir sein.
+
+[677]
+sprecher: JEDERMANN
+# zeit: teil 2 0:12:39-0:12:47
+de: Leibeigene Knecht, was sollen mir die, Wenn ich die mitnähm, das wär ein Ding,
+
+[678]
+# zeit: teil 2 0:12:47-0:12:55
+de: Davon ich Hilfe hätt gering. Ist alls zu End das Freudenmahl
+
+[679]
+# zeit: teil 2 0:12:56-0:12:59
+# GEKÜRZT (prüfen), gestrichen: Bleibt mir keine andere Hilfe dann,
+de: Und alle fort aus meinem Saal?
+
+[680]
+# zeit: teil 2 0:13:00-0:13:10
+de: Bin ich denn ein verlorner Mann? Und ganz alleinig auf der Welt,
+
+[681]
+# zeit: teil 2 0:13:18-0:13:21
+de: Ist es schon so um mich bestellt, Hat mich Der schon dazu gemacht,
+
+[682]
+# zeit: teil 2 0:13:28-0:13:33
+de: Ganz nackend und ohn alle Macht, Als läg ich schon in meinem Grab,
+
+[683]
+# zeit: teil 2 0:13:40-0:13:46
+de: Wo ich doch mein warm Blut noch hab Und Knecht mir noch gehorsam sein
+
+[684]
+# zeit: teil 2 0:13:46-0:13:53
+de: Und Häuser viel und Schätze mein, Auf! schlagt die Feuerglocken drein!
+
+[685]
+# zeit: teil 2 0:13:57-0:14:08
+de: Ihr Knecht nit lungert in dem Haus Kommt allesamt zu mir heraus.
+
+[686]
+# zeit: teil 2 0:14:15-0:14:27
+de: Ich muß schnell eine Reise tun Und das zu Fuß und nit zu Wagen,
+
+[687]
+# zeit: teil 2 0:14:28-0:14:32
+de: Gesamte Knecht, die sollen mit Und meine große Geldtruhen,
+
+[688]
+# zeit: teil 2 0:14:33-0:14:38
+de: Die sollen sie herbeitragen. Die Reis wird wie ein Kriegszug scharf
+
+[689]
+# zeit: teil 2 0:14:38-0:14:39
+de: Daß ich der Schätze sehr bedarf.
+
+[690]
+sprecher: HAUSVOGT
+# zeit: teil 2 0:14:40-0:14:42
+de: Die schwere Truhn, die drinnen steht?
+
+[691]
+sprecher: JEDERMANN
+# zeit: teil 2 0:14:42-0:15:25
+de: Ja, eilig, ohne viel Gered. Hab Euch berufen für eine Reis,
+
+[692]
+# zeit: teil 2 0:15:25-0:15:34
+de: Daß jeder mir Gehorsam erweis. Die Reis ist seltsam und recht weit
+
+[693]
+# zeit: teil 2 0:15:34-0:15:39
+de: Und fordert zuverlässige Leut, Daß sie in aller Still gescheh
+
+[694]
+# zeit: teil 2 0:15:39-0:15:41
+de: Des ich zu Euch mich wohl verseh.
+
+[696]
+sprecher: HAUSVOGT
+# zeit: teil 2 0:15:41-0:15:46
+de: Ihr tut, was anbefiehlt der Herr.
+
+[697]
+sprecher: JEDERMANN
+# zeit: teil 2 0:15:47-0:15:52
+de: Nun, wollen wir die Reis angehen, Ganz in der Still, heimlicher Weis.
+
+[699]
+sprecher: HAUSVOGT
+# zeit: teil 2 0:15:53-0:16:03
+de: Nein, ist der Tod grausamer Gstalt, Er kommt auf uns zu mit Gewalt.
+
+[700]
+sprecher: TOD
+# zeit: teil 2 0:16:08-0:16:08
+de: Du Narr, bald ist die Stund vertan Nimmst immer noch Vernunft nit an.
+
+[701]
+# zeit: teil 2 0:16:11-0:16:19
+de: Weißt nit ein recht Geleit zu suchen, Bald wirst verzweifeln und dir fluchen.
+
+[702]
+sprecher: JEDERMANN
+# zeit: teil 2 0:16:23-0:16:29
+de: Ach Gott, wie graust mir vor dem Tod, Der Angstschweiß bricht mir aus vor Not
+
+[703]
+# zeit: teil 2 0:16:29-0:16:38
+de: Kann der die Seel im Leib uns morden Was ist denn gählings aus mir worden?
+
+[704]
+# zeit: teil 2 0:16:38-0:16:48
+de: Hab immer doch in bösen Stunden Mir irgend einen Trost ausgfunden.
+
+[705]
+# zeit: teil 2 0:16:48-0:16:53
+de: War nie verlassen ganz und gar, Nie kein erbärmlich armer Narr.
+
+[706]
+# zeit: teil 2 0:16:55-0:16:57
+de: War immer wo doch noch ein Halt Und habs gewendet mit Gewalt.
+
+[707]
+# zeit: teil 2 0:16:58-0:17:05
+de: Sind all denn meine Kräft dahin, Und alls verworren schon mein Sinn,
+
+[708]
+# zeit: teil 2 0:17:05-0:17:18
+de: Daß mich kaum mehr besinnen kann, Wer bin ich denn: der Jedermann,
+
+[709]
+# zeit: teil 2 0:17:18-0:17:34
+de: Der reiche Jedermann allzeit. Das ist mein Hand, das ist mein Kleid
+
+[710]
+# zeit: teil 2 0:17:35-0:17:38
+de: Und was da steht auf diesem Platz, Das ist mein Geld, das ist mein Schatz,
+
+[711]
+# zeit: teil 2 0:17:41-0:17:44
+de: Durch den ich jederzeit mit Macht Hab alles spielend vor mich bracht.
+
+[712]
+# zeit: teil 2 0:17:49-0:17:53
+de: Nun wird mir wohl, daß ich den seh Recht bei der Hand in meiner Näh.
+
+[713]
+# zeit: teil 2 0:17:54-0:17:58
+de: Wenn ich bei dem verharren kann Geht mich kein Graus und Ängsten an.
+
+[714]
+# zeit: teil 2 0:17:59-0:18:14
+de: Weh aber, ich muß ja dorthin, Das kommt mir jählings in den Sinn.
+
+[715]
+# zeit: teil 2 0:18:14-0:18:21
+de: Der Bot war da, die Ladung ist beschehn Nun heißt es auf und dorthin gehn.
+
+[716]
+# zeit: teil 2 0:18:24-0:18:30
+de: Nit ohne dich, du mußt mit mir, Laß dich um alles nit hinter mir.
+
+[717]
+# zeit: teil 2 0:18:30-0:18:39
+de: Du mußt jetzt in ein andres Haus Drum auf mit dir und schnell heraus.
+
+[718]
+sprecher: MAMMON
+# zeit: teil 2 0:18:41-0:18:47
+de: Ei Jedermann, was ist mit dir? Du bist ja grausamlich in Eil
+
+[719]
+# zeit: teil 2 0:18:48-0:18:49
+de: Und bleich wie Kreiden all die Weil.
+
+[720]
+sprecher: JEDERMANN
+# zeit: teil 2 0:18:52-0:18:54
+de: Wer bist denn du?
+
+[721]
+sprecher: MAMMON
+# zeit: teil 2 0:18:55-0:18:58
+de: Kennst vom Gesicht mich nit Und willst mich dorthin zerren mit?
+
+[722]
+# zeit: teil 2 0:18:59-0:19:07
+de: Dein Reichtum bin ich halt, dein Geld, Dein eins und alles auf der Welt.
+
+[723]
+sprecher: JEDERMANN
+# zeit: teil 2 0:19:07-0:19:11
+de: Dein Antlitz dünkt mir nit so gut Gibt mir nit rechten Freudenmut
+
+[724]
+# zeit: teil 2 0:19:12-0:19:14
+de: Das ist gleichviel, du mußt mitgehen.
+
+[725]
+sprecher: MAMMON
+# zeit: teil 2 0:19:23-0:19:25
+de: Was solls, kann alls von hier geschehen, Weißt wohl, was ich in Mächten hab,
+
+[726]
+# zeit: teil 2 0:19:25-0:19:30
+de: Sag was dich drückt, dem helf ich ab.
+
+[727]
+sprecher: JEDERMANN
+# zeit: teil 2 0:19:32-0:19:36
+de: Die Sach ist anderster bewandt Es ist von wo um mich gesandt.
+
+[728]
+sprecher: MAMMON
+# zeit: teil 2 0:19:36-0:19:37
+de: Von
+
+[729]
+sprecher: JEDERMANN
+# zeit: teil 2 0:19:37-0:19:39
+de: Ja, es war ein Bot bei mir.
+
+[730]
+sprecher: MAMMON
+# zeit: teil 2 0:19:40-0:19:49
+de: Ist es an dem, du mußt von hier?! Ei was, na ja, gehab dich wohl
+
+[731]
+# zeit: teil 2 0:19:49-0:19:56
+de: Ein Bot war da, daß er ihn hol Dorthin, das ist ja schleunig kommen
+
+[732]
+# zeit: teil 2 0:19:56-0:19:59
+de: Hab vordem nichts derart vernommen.
+
+[733]
+sprecher: JEDERMANN
+# zeit: teil 2 0:19:59-0:20:02
+de: Und du gehst mit, es ist an dem.
+
+[734]
+sprecher: MAMMON
+# zeit: teil 2 0:20:04-0:20:08
+de: Nit einen Schritt, bin hier bequem.
+
+[735]
+sprecher: JEDERMANN
+# zeit: teil 2 0:20:09-0:20:13
+de: Bist mein, mein Eigentum, mein Sach.
+
+[736]
+sprecher: MAMMON
+# zeit: teil 2 0:20:16-0:20:19
+de: Dein Eigen, ha, daß ich nit lach.
+
+[737]
+sprecher: JEDERMANN
+# zeit: teil 2 0:20:22-0:20:24
+de: Willst aufrebellen, du Verflucht! du Ding!
+
+[738]
+sprecher: MAMMON
+# zeit: teil 2 0:20:25-0:20:33
+de: Du, trau mir nit, dein Wut acht ich gering, Wird umkehrt wohl beschaffen sein.
+
+[739]
+# zeit: teil 2 0:20:34-0:20:40
+de: Ich steh gar groß, du zwergisch klein. Du Kleiner wirst wohl sein der Knecht
+
+[740]
+# zeit: teil 2 0:20:40-0:20:45
+de: Und dünkts dich, anders wärs gewesen, Das war ein Trug und Narrenwesen.
+
+[741]
+sprecher: JEDERMANN
+# zeit: teil 2 0:20:45-0:20:48
+de: Hab dich gehabt zu meim Befehl.
+
+[742]
+sprecher: MAMMON
+# zeit: teil 2 0:20:48-0:20:54
+de: Und ich regiert in deiner Seel.
+
+[743]
+sprecher: JEDERMANN
+# zeit: teil 2 0:20:55-0:20:57
+de: Warst mir zu Diensten in Haus und Gassen.
+
+[744]
+sprecher: MAMMON
+# zeit: teil 2 0:20:58-0:21:00
+de: Ja, dich am Schnürl tanzen lassen.
+
+[745]
+sprecher: JEDERMANN
+# zeit: teil 2 0:21:01-0:21:04
+de: Warst mein leibeigner Knecht und Sklav.
+
+[746]
+sprecher: MAMMON
+# zeit: teil 2 0:21:04-0:21:07
+de: Nein, du mein Hampelmann recht brav.
+
+[747]
+sprecher: JEDERMANN
+# zeit: teil 2 0:21:08-0:21:09
+de: Hab dich allein gedurft anrühren.
+
+[748]
+sprecher: MAMMON
+# zeit: teil 2 0:21:10-0:21:17
+de: Und ich alleinig dich nasführen. Du Laff, du ungebrannter Narr,
+
+[749]
+# zeit: teil 2 0:21:18-0:21:25
+de: Erznarr du, Jedermann sieh zu Ich bleib dahier und wo bleibst du?
+
+[750]
+# zeit: teil 2 0:21:28-0:21:28
+# GEKÜRZT (prüfen), gestrichen: in dich hab eingelegt Darnach hast du dich halt geregt.
+de: Was ich
+
+[757]
+# zeit: teil 2 0:21:28-0:21:33
+de: Bald werden dir die Sinn vergehen Und mich wirst nimmer wiedersehen.
+
+[758]
+# zeit: teil 2 0:21:34-0:21:38
+de: War dir geliehen für irdische Täg Und geh nit mit auf deinen Weg,
+
+[759]
+# zeit: teil 2 0:21:38-0:21:45
+de: Geh nit, bleib hier, laß dich allein Ganz bloß und nackt in Not und Pein.
+
+[760]
+# zeit: teil 2 0:21:47-0:21:55
+de: Ist alls um nichts dein Handausrecken Und hilft kein Knirschen und Zähnebläcken,
+
+[761]
+# zeit: teil 2 0:21:56-0:22:02
+de: Fährst in die Gruben nackt und bloß, So wie du kamst aus Mutter Schoß.
+
+[762]
+sprecher: WERKE
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Jedermann!
+
+[763]
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Jedermann, hörst mich nicht?
+
+[764]
+sprecher: JEDERMANN
+# zeit: teil 2 0:22:12-0:23:32
+de: Ist als wenn eins gerufen hätt, Die Stimme war schwach und doch recht klar,
+
+[765]
+# zeit: teil 2 0:23:35-0:23:40
+de: Hilf Gott, daß es nit meine Mutter war. Ist gar ein alt, gebrechlich Weib,
+
+[766]
+# zeit: teil 2 0:23:41-0:23:46
+de: Möcht, daß der Anblick erspart ihr bleib. O nur so viel erbarm dich mein,
+
+[767]
+# zeit: teil 2 0:23:46-0:23:47
+de: Laß das nit meine Mutter sein!
+
+[768]
+sprecher: WERKE
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Jedermann!
+
+[769]
+sprecher: JEDERMANN
+# zeit: teil 2 0:23:53-0:23:57
+de: Seis wer da will, hab itzt nit Muß Für irdisch Händel und Verdruß.
+
+[770]
+sprecher: WERKE
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Hörst mich nit, Jedermann?
+
+[771]
+sprecher: JEDERMANN
+# zeit: teil 2 0:24:01-0:24:08
+de: Ist ein krank Weib, Was kümmerts mich, soll sehen wo sie bleib.
+
+[772]
+sprecher: WERKE
+# zeit: teil 2 0:24:10-0:24:20
+de: Mein Jedermann, ich gehör zu dir, Um deinetwillen lieg ich hier.
+
+[773]
+sprecher: JEDERMANN
+# zeit: teil 2 0:24:21-0:24:23
+de: Wie soll denn das bewendet sein?
+
+[774]
+sprecher: WERKE
+# zeit: teil 2 0:24:24-0:24:30
+de: Sieh, ich bin all die Werke dein.
+
+[775]
+sprecher: JEDERMANN
+# zeit: teil 2 0:24:31-0:24:38
+de: Ich will kein Spott, ich sterb allweg.
+
+[776]
+sprecher: WERKE
+# zeit: teil 2 0:24:38-0:24:38
+# GEKÜRZT (prüfen), gestrichen: Komm doch zu mir den kleinen
+de: Weg.
+
+[777]
+sprecher: JEDERMANN
+# zeit: teil 2 0:24:46-0:24:58
+de: Das wird mit Willen nit geschehen, Meine Werke will ich jetzt nit sehen.
+
+[778]
+# zeit: teil 2 0:24:58-0:25:01
+de: Ist nit der Anblick, nach dem mich verlangt.
+
+[779]
+sprecher: WERKE
+# zeit: teil 2 0:25:02-0:25:12
+de: Bin schmählich schwach, muß liegen hier, Wär ichs imstand, ich lief zu dir.
+
+[780]
+sprecher: JEDERMANN
+# zeit: teil 2 0:25:13-0:25:18
+de: Brauch nit ein fremd Gebrest dahier, Liegt Angst und Marter gnug auf mir.
+
+[782]
+# zeit: teil 2 0:25:18-0:25:31
+de: Des Weges muß ich jetzt allein
+
+[783]
+sprecher: WERKE
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Nein, ich will mit, denn ich bin dein.
+
+[784]
+# zeit: teil 2 0:25:42-0:25:48
+de: Auf mir liegt viel Gebrest und Last Indem du mein gedacht nit hast.
+
+[785]
+# zeit: teil 2 0:25:50-0:25:57
+de: Ohn dich könnt ich mich flink bewegen Lief dir zu Seit auf allen Wegen.
+
+[786]
+sprecher: JEDERMANN
+# zeit: teil 2 0:26:02-0:26:06
+de: O Werke mein, mit mir stehts schlecht. Ist mir gar sehr um guten Rat
+
+[787]
+# zeit: teil 2 0:26:06-0:26:07
+de: Und das mir eines Hilfe brächt!
+
+[788]
+sprecher: WERKE
+# zeit: teil 2 0:26:12-0:26:18
+de: Jedermann, ich hab wohl vernommen Du bist entboten zu deinem Erlöser,
+
+[789]
+# zeit: teil 2 0:26:18-0:26:25
+de: Vor ein höchst Gericht zu kommen! Willst du nit gehen verloren, Mann,
+
+[790]
+# zeit: teil 2 0:26:27-0:26:29
+de: Tritt nit allein die Wanderung an, Das sag ich dir!
+
+[792]
+# zeit: teil 2 0:26:31-0:26:44
+de: Ob ich mit dir den Weg will gehn? Fragst du mich das, mein Jedermann?
+
+[793]
+sprecher: JEDERMANN
+# zeit: teil 2 0:26:48-0:26:50
+de: Wie du mich sehnlich siehest an Ist mir, als hätt in meinem Leben,
+
+[794]
+# zeit: teil 2 0:26:51-0:26:57
+de: Nit Freund, noch Liebste, nit Weib noch Mann Mir keinen solchen Blick gegeben!
+
+[795]
+sprecher: WERKE
+# zeit: teil 2 0:27:00-0:27:08
+de: O Jedermann, daß du so später Stund, Dich kehrest zu meinem Aug' und Mund!
+
+[796]
+sprecher: JEDERMANN
+# zeit: teil 2 0:27:13-0:27:15
+de: Hast ein Gesicht verhärmt und bleich Und dünkt mich doch an Schönheit reich.
+
+[797]
+# zeit: teil 2 0:27:16-0:27:25
+de: Mir ist, je mehr ich dich anseh So mehr wird mir im Herzen weh,
+
+[798]
+# zeit: teil 2 0:27:26-0:27:30
+# GEKÜRZT (prüfen), gestrichen: sänftlich auch, vermischter Weis, Daß
+de: Und ich mich nit zu nehmen weiß.
+
+[799]
+# zeit: teil 2 0:27:37-0:27:41
+de: Mir ist, könnt deiner Augen Schein Durch meine Augen dringen ein,
+
+[800]
+# zeit: teil 2 0:27:41-0:27:45
+de: Ein großes Heil und Segen dann Geschäh an einem armen Mann.
+
+[801]
+# zeit: teil 2 0:27:51-0:27:55
+de: Doch weiß ich, dies ist nun versäumt Und jetzt ist alls nur wie geträumt!
+
+[802]
+sprecher: WERKE
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Hättest erkannt in deinem Sinn, Daß ich nit völlig häßlich bin,
+
+[803]
+# zeit: teil 2 0:28:06-0:28:10
+de: Wärest bei mir verblieben viel Und fern der Welt und bösem Spiel!
+
+[804]
+# zeit: teil 2 0:28:16-0:28:22
+de: Komm näher, meine Stimm ist leis –: Bei Armen wärest eingegangen
+
+[805]
+# zeit: teil 2 0:28:22-0:28:30
+de: Recht als ihr Bruder, heiliger Weis, Und göttlich Leid und irdischen Schmerz
+
+[806]
+# zeit: teil 2 0:28:30-0:28:36
+de: Die hättest zu lieben angefangen Und aufgegangen wäre dein Herz.
+
+[807]
+# zeit: teil 2 0:28:36-0:28:45
+de: Und ich, wie ich gebrechlich bin, Ich wär, verklärt vor deinem Sinn,
+
+[808]
+# zeit: teil 2 0:28:46-0:28:53
+de: Dir worden ein göttliches Gefäß, Ein Kelch der überströmenden Gnaden
+
+[809]
+# zeit: teil 2 0:28:54-0:28:56
+de: Dazu deine Lippen waren geladen.
+
+[810]
+sprecher: JEDERMANN
+# zeit: teil 2 0:28:57-0:29:02
+de: Und dich hab ich mögen erkennen nicht! War so verblendet mein Gesicht!
+
+[811]
+# zeit: teil 2 0:29:03-0:29:08
+de: O weh, was sind wir für Wesen dann Wenn solches uns geschehen kann!
+
+[812]
+sprecher: WERKE
+# zeit: teil 2 0:29:12-0:29:16
+de: Ich war ein Kelch der vor dir stand, Gefüllt vom Himmel bis an den Rand,
+
+[813]
+# zeit: teil 2 0:29:20-0:29:24
+de: Von Irdischem war darin kein Ding, Drum schien ich deinen Augen gering.
+
+[814]
+sprecher: JEDERMANN
+# zeit: teil 2 0:29:26-0:29:31
+de: O könnt ich sie ausreißen beid Mir wär im Dunklen nit so bang
+
+[815]
+# zeit: teil 2 0:29:32-0:29:38
+de: Als da sie mich zu bittrem Leid Falsch han geführt mein Leben lang!
+
+[816]
+sprecher: WERKE
+# zeit: teil 2 0:29:38-0:29:39
+de: O weh, nun müssen die Lippen dein, Auf ewig ungetränket sein!
+
+[817]
+# zeit: teil 2 0:29:49-0:29:56
+de: Hast wollen dich tränken an der Welt, Da ward der Kelch dir weggestellt!
+
+[818]
+sprecher: JEDERMANN
+# zeit: teil 2 0:29:56-0:30:00
+de: Des fühl ich ein wütendes Dürsten schon Durch alle meine Adern rinnen
+
+[819]
+# zeit: teil 2 0:30:01-0:30:12
+de: Und Raserei in allen Sinnen! Da hab ich meines Lebens Lohn!
+
+[820]
+sprecher: WERKE
+# zeit: teil 2 0:30:15-0:30:19
+de: Das ist die bitter brennend Reu Das sind deine ungelittenen Leiden!
+
+[821]
+# zeit: teil 2 0:30:20-0:30:26
+de: O könnten dein Herz sie schaffen neu, Wie selig wäre das uns Beiden!
+
+[822]
+sprecher: JEDERMANN
+# zeit: teil 2 0:30:26-0:30:32
+de: So wollt ich ganz zernichtet sein, Wie an dem ganzen Wesen mein
+
+[823]
+# zeit: teil 2 0:30:32-0:30:37
+de: Nit eine Fiber jetzt nit schreit Vor tiefer Reu und wildem Leid!
+
+[824]
+# zeit: teil 2 0:30:37-0:30:38
+de: Zurück! und kann nit! Noch einmal! Und kommt nit wieder! Graus und Qual!
+
+[825]
+# zeit: teil 2 0:30:43-0:30:58
+de: Hie wird kein zweites Mal gelebt! Nun weiß die aufgerissne Brust,
+
+[826]
+# zeit: teil 2 0:31:06-0:31:11
+de: Als sie es nie zuvor gewußt, Was dieses Wort bedeuten mag:
+
+[827]
+# zeit: teil 2 0:31:12-0:31:20
+de: Lieg hin und stirb, hie ist dein Tag!
+
+[828]
+sprecher: WERKE
+# zeit: teil 2 0:31:27-0:31:28
+de: Mag diese Reu, so brennend groß, Mich nit vom Boden winden los,
+
+[829]
+# zeit: teil 2 0:31:29-0:31:30
+# GEKÜRZT (prüfen), gestrichen: mag ich nit auf Füßen stehn! Und ihm die Stund zur Seiten gehn!
+de: Weh,
+
+[831]
+sprecher: JEDERMANN
+# zeit: teil 2 0:31:30-0:31:58
+de: Für jedes Ding kommt halt der Dank! Werke, um alles! laß mich nit im Stich!
+
+[832]
+# zeit: teil 2 0:31:58-0:32:12
+de: Bin sonst verloren sicherlich! Hilf du mir, Rechenschaft zu geben
+
+[833]
+# zeit: teil 2 0:32:12-0:32:18
+de: Vor dem, der ist Herr über Tod und Leben Und König in der Ewigkeit,
+
+[834]
+# zeit: teil 2 0:32:19-0:32:20
+de: Sonst bin ich verloren für alle Zeit!
+
+[835]
+sprecher: WERKE
+# zeit: teil 2 0:32:25-0:32:26
+de: O Jedermann!
+
+[836]
+sprecher: JEDERMANN
+# zeit: teil 2 0:32:26-0:32:30
+de: Laß mich nit ohne Rat!
+
+[837]
+sprecher: WERKE
+# zeit: teil 2 0:32:30-0:32:37
+de: Ich hab eine Schwester, Glaube genannt, Wenn die wollt sich erbitten lassen,
+
+[838]
+# zeit: teil 2 0:32:38-0:32:44
+de: Daß sie mit dir zög deine Straßen Und trät mit dir vor Gotts Gericht!
+
+[839]
+sprecher: JEDERMANN
+# zeit: teil 2 0:32:45-0:32:47
+de: Ruf die um alls! die Zeit entfliecht!
+
+[840]
+sprecher: WERKE
+# zeit: teil 2 0:32:47-0:32:54
+de: Mag sein, sie kehrt von dir sich ab, Dann mußt du ungetröst ins Grab.
+
+[841]
+# zeit: teil 2 0:32:59-0:33:01
+de: Wirst du recht mit ihr reden können Wird sie dir ihre Hilf vergönnen.
+
+[842]
+sprecher: JEDERMANN
+# zeit: teil 2 0:33:01-0:33:06
+de: Wenn einer keine Zungen hätt, Die Angst und Not macht ihn beredt!
+
+[843]
+sprecher: WERKE
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: War nit von Nöten laut Geschrei, Ich fühl, die Schwester kommt herbei!
+
+[844]
+# zeit: teil 2 0:33:25-0:33:29
+de: Lieb Schwester, der Mann ist schwer in Not. Willst ihm beistehn bei seinem Tod?
+
+[845]
+# zeit: teil 2 0:33:31-0:33:39
+de: Mir fehlt die Kraft, bin allzuschwach, Kann nit vertreten seine Sach.
+
+[846]
+sprecher: GLAUBE
+# zeit: teil 2 0:33:46-0:33:50
+de: Hast mich dein Leben lang verlacht Und Gottes Wort für nichts geacht,
+
+[847]
+# zeit: teil 2 0:33:51-0:33:55
+de: Geht nun in deiner Todesstund Ein ander Red' aus deinem Mund?
+
+[848]
+sprecher: JEDERMANN
+# zeit: teil 2 0:33:57-0:33:59
+de: Ich glaub – ich glaub
+
+[849]
+sprecher: GLAUBE
+# zeit: teil 2 0:33:59-0:34:00
+de: Die Red' ist arm!
+
+[850]
+sprecher: JEDERMANN
+# zeit: teil 2 0:34:01-0:34:08
+de: O, daß sich meiner Gott erbarm! Ich glaub die zwölf Artikel mit Fleiß
+
+[851]
+# zeit: teil 2 0:34:10-0:34:13
+# GEKÜRZT (prüfen), gestrichen: ich von Kindschulzeiten weiß: Was sie
+de: Die vorstellen ganz und gar,
+
+[852]
+# zeit: teil 2 0:34:13-0:34:14
+de: Nehm ich für heilig hin und wahr.
+
+[853]
+sprecher: GLAUBE
+# zeit: teil 2 0:34:17-0:34:21
+de: Das ist des Glaubens ein ärmlich Teil. Baut dir hinüber keine Brück.
+
+[854]
+# zeit: teil 2 0:34:22-0:34:24
+de: Weißt du nit besseres unverweil?
+
+[855]
+sprecher: JEDERMANN
+# zeit: teil 2 0:34:24-0:34:34
+de: Ich glaub – an Gottes Langmut Wenn einer bei Zeiten Buß tut.
+
+[856]
+# zeit: teil 2 0:34:35-0:34:40
+de: Aber ich bin in Sünden zu weit Dahin reicht keine Barmherzigkeit.
+
+[857]
+sprecher: GLAUBE
+# zeit: teil 2 0:34:41-0:34:49
+de: Bist ganz in Wollust denn ertrunken In Lastern völlig gar versunken,
+
+[858]
+# zeit: teil 2 0:34:49-0:34:54
+de: Daß dir nit auf die Lippen kommt Was ewig deiner Seelen frommt?
+
+[859]
+sprecher: JEDERMANN
+# zeit: teil 2 0:34:55-0:34:56
+de: Ich glaub
+
+[860]
+sprecher: GLAUBE
+# zeit: teil 2 0:34:58-0:35:02
+de: Glaubst du an Jesu Christ Der von dem Vater kommen ist,
+
+[861]
+# zeit: teil 2 0:35:03-0:35:08
+de: Ein Mensch und unsersgleichen worden Von einem irdischen Weibe geboren,
+
+[862]
+# zeit: teil 2 0:35:08-0:35:14
+de: Und hat in Marterqual sein Leben Um deinetwillen hingegeben
+
+[863]
+# zeit: teil 2 0:35:14-0:35:21
+de: Und ist erstanden von dem Tod, Daß du versöhnet seist mit Gott?
+
+[864]
+sprecher: JEDERMANN
+# zeit: teil 2 0:35:21-0:35:30
+de: Ja! Ich glaub: Solches hat er vollbracht, Des Vaters Zorn zunicht gemacht
+
+[865]
+# zeit: teil 2 0:35:31-0:35:35
+de: Der Menschheit ewig Heil erworben Und ist dafür am Kreuz verstorben.
+
+[866]
+# zeit: teil 2 0:35:37-0:35:41
+de: Doch weiß ich, solches kommt zugut, Nur dem der heilig ist und gut:
+
+[867]
+# zeit: teil 2 0:35:41-0:35:45
+de: Durch gute Werk und Frommheit eben Erkauft er sich ein ewig Leben.
+
+[868]
+# zeit: teil 2 0:35:46-0:35:54
+de: Da sieh, so stehts um meine Werk: Von Sünden hab ich einen Berg
+
+[869]
+# zeit: teil 2 0:35:54-0:36:00
+de: So überschwer auf mich geladen, Daß mich Gott gar nit kann begnaden,
+
+[870]
+# zeit: teil 2 0:36:00-0:36:02
+de: Als er der Höchstgerechte ist.
+
+[871]
+sprecher: GLAUBE
+# zeit: teil 2 0:36:04-0:36:08
+de: Bist du ein solcher Zweifelchrist Und weißt nit Gotts Barmherzigkeit?
+
+[872]
+sprecher: JEDERMANN
+# zeit: teil 2 0:36:09-0:36:11
+de: Gott straft erschrecklich!
+
+[873]
+sprecher: GLAUBE
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Gott verzeiht! Ohn Maßen!
+
+[874]
+sprecher: JEDERMANN
+# zeit: teil 2 0:36:13-0:36:19
+de: Schlug den Pharao, Schlug Sodom und Gomora, schlug,
+
+[875]
+# zeit: teil 2 0:36:19-0:36:20
+de: Schlug!
+
+[876]
+sprecher: GLAUBE
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Nein, gab hin den eignen Sohn In Erdenqual vom Strahlenthron,
+
+[877]
+# zeit: teil 2 0:36:32-0:36:37
+de: Daß als ein Mensch er werd geboren Und keiner ginge mehr verloren,
+
+[878]
+# zeit: teil 2 0:36:38-0:36:44
+de: Nit einer, nit der letzte, nein, Er finde denn das ewige Leben.
+
+[879]
+# zeit: teil 2 0:36:44-0:36:55
+de: »Um der Sünder willen bin ich kommen, Der Gsund bedarf keines Arztes dann«
+
+[880]
+# zeit: teil 2 0:36:55-0:37:01
+de: Die Red ist aus dem Munde kommen, Der keine Lügen reden kann.
+
+[881]
+# zeit: teil 2 0:37:03-0:37:08
+de: Glaubst du daran in diesem Leben, So ist dir deine Sünd vergeben
+
+[882]
+# zeit: teil 2 0:37:08-0:37:12
+de: Und ist gestillet Gottes Zorn.
+
+[883]
+sprecher: JEDERMANN
+# zeit: teil 2 0:37:16-0:37:23
+de: O, deine Worte sind gelind, Mir ist, als wär ich neugeboren.
+
+[884]
+# zeit: teil 2 0:37:23-0:37:31
+de: Ich glaube: So lang ich atme auf Erden, Mag ich durch Christum gerettet werden.
+
+[885]
+sprecher: GLAUBE
+# zeit: teil 2 0:37:31-0:37:38
+de: Es ist an dem, nun geh hinein, Von deinen Sünden wasch dich rein.
+
+[886]
+sprecher: JEDERMANN
+# zeit: teil 2 0:37:38-0:37:42
+de: Wo wär ein solcher heiliger Quell, Daß ich zu ihm mich hintrüg schnell?
+
+[887]
+sprecher: GLAUBE
+# zeit: teil 2 0:37:43-0:37:48
+de: Ein guter Helfer wartet dein, Bei ihm wird deine Seele rein.
+
+[888]
+# zeit: teil 2 0:37:49-0:37:54
+de: Kehr wieder in einem weißen Gewand, Dann ziehest hin an meiner Hand
+
+[889]
+# zeit: teil 2 0:37:55-0:38:00
+de: Und mitzugehen deine Werk Gewinnen mächtig Kraft und Stärk.
+
+[890]
+sprecher: JEDERMANN
+# zeit: teil 2 0:38:03-0:38:10
+de: O ewiger Gott! O göttliches Gesicht! O rechter Weg! O himmlisches Licht!
+
+[891]
+# zeit: teil 2 0:38:11-0:38:17
+de: Hier schrei ich zu dir in letzter Stund, Ein Klageruf geht aus meinem Mund.
+
+[892]
+# zeit: teil 2 0:38:17-0:38:28
+de: O mein Erlöser, den Schöpfer erbitt, Daß er beim Ende mir gnädig sei,
+
+[893]
+# zeit: teil 2 0:38:28-0:38:35
+de: Wenn der höllische Feind sich drängt herbei, Und der Tod mir grausam die Kehle zuschnürt,
+
+[894]
+# zeit: teil 2 0:38:35-0:38:43
+de: Daß er meine Seel dann hinaufführt. Und, Heiland, mach durch deine Fürbitt,
+
+[895]
+# zeit: teil 2 0:38:46-0:38:50
+de: Daß ich zu seiner Rechten hintritt, In seine Glorie mit ihm zu gehn.
+
+[896]
+# zeit: teil 2 0:38:50-0:38:56
+de: Laß dir dies mein Gebet anstehn, Um willen, daß du am Kreuz bist gestorben
+
+[897]
+# zeit: teil 2 0:38:56-0:38:59
+de: Und hast all unsre Seelen erworben.
+
+[898]
+sprecher: KNECHT
+# zeit: teil 2 0:38:59-0:39:43
+de: Was bleibt ihr stehen, Frau, zur Stund? Wie ist euch? seid ihr nit gesund?
+
+[899]
+# zeit: teil 2 0:39:45-0:39:48
+de: Wollt ihr leicht heim in euer Bett Statt nächtlings zu der Morgenmett?
+
+[900]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 2 0:39:49-0:39:53
+de: Sind wir denn so verspät't alsdann Und hebt sich schon die Frühmett an?
+
+[901]
+# zeit: teil 2 0:39:54-0:40:01
+de: Ich hör ein also herrlich Klingen Als täten alle Engel singen!
+
+[902]
+sprecher: KNECHT
+# zeit: teil 2 0:40:02-0:40:08
+de: Verspätet sind wir keinerweis, Auch hör ich nichts, nit laut noch leis.
+
+[903]
+sprecher: JEDERMANNS MUTTER
+# zeit: teil 2 0:40:08-0:40:15
+de: Ich hörs und weiß im Herzen mein Das sind die himmlischen Schalmein.
+
+[904]
+# zeit: teil 2 0:40:15-0:40:22
+de: So singen sie vor Gottes Thron: Das geht auf meinen lieben Sohn.
+
+[905]
+# zeit: teil 2 0:40:23-0:40:30
+de: Ich spür zu dieser nächtigen Stund Ist seine Seele worden gesund.
+
+[906]
+# zeit: teil 2 0:40:31-0:40:37
+de: Er ist versöhnet Gott dem Herrn Des sterb ich freudiglich und gern.
+
+[907]
+# zeit: teil 2 0:40:38-0:40:43
+de: Erhört ist meine große Bitt, Und weiß daß ich einmal hintritt
+
+[908]
+# zeit: teil 2 0:40:43-0:40:47
+de: Vor Gottes meines Schöpfers Thron Und find dort meinen lieben Sohn.
+
+[909]
+# zeit: teil 2 0:40:49-0:40:56
+de: Bald lässest deine Dienerin In deinen Frieden fahren hin.
+
+[910]
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Amen.
+
+[911]
+sprecher: KNECHT
+# zeit: teil 2 0:41:03-0:41:06
+de: Wollt ihr nit kommen, Frau? Die Zeit vergeht, es wird schon grau.
+
+[912]
+sprecher: GLAUBE
+# zeit: teil 2 0:41:16-0:41:23
+de: Jedermann, so sei Gott mit dir, Als, wie ich dich nun und hier,
+
+[913]
+# zeit: teil 2 0:41:23-0:41:29
+de: In deines Erlösers Hand befehl, So sei deine Rechenschaft ohn Fehl.
+
+[914]
+# zeit: teil 2 0:41:29-0:41:41
+de: Nun faß dir einen fröhlichen Mut Nun kommen deine Werke gut
+
+[915]
+# zeit: teil 2 0:41:41-0:41:47
+de: Sind ledig all ihrer Beschwer Und treten starken Schrittes einher.
+
+[916]
+sprecher: WERKE
+# zeit: teil 2 0:41:48-0:41:54
+de: Jedermann, ich bins, deine Freundin, Ich segne dich in meinem Sinn,
+
+[917]
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Du hast mich geschaffen von Schmerzen frei, Nun geh ich mit dir, wohin es auch sei.
+
+[918]
+sprecher: JEDERMANN
+# zeit: teil 2 0:42:03-0:42:06
+de: O, meine Werke, wie ich eure Stimme hör, Muß ich vor Freuden weinen sehr.
+
+[919]
+sprecher: GLAUBE
+# zeit: teil 2 0:42:10-0:42:16
+de: Nun sollst du weinen und trauern nimmermehr, Nein, freuen dich und fassen einen frohen Mut,
+
+[920]
+# zeit: teil 2 0:42:17-0:42:20
+de: Gott sieht dich von seinem Thron recht gut!
+
+[921]
+sprecher: JEDERMANN
+# zeit: teil 2 0:42:23-0:42:29
+de: Dann ich nit Zögerung noch Aufschub such. Ihr Freunde ich mein wir gehen selbdritt,
+
+[922]
+# zeit: teil 2 0:42:30-0:42:31
+de: Von euch will ich mich scheiden nit.
+
+[925]
+sprecher: TEUFEL
+# zeit: teil 2 0:42:32-0:43:02
+# GEKÜRZT (prüfen), gestrichen: Muß taub auf beiden Ohren sein! Was geht er
+de: denn in dieses Haus?
+
+[926]
+# zeit: teil 2 0:43:11-0:43:24
+de: Da hol ihn dieser und jener heraus! Ich warte derweilen an der Tür,
+
+[927]
+# zeit: teil 2 0:43:24-0:43:31
+de: Faß ihn, und meines Wegs ihn führ. Kann sein, er läßt mich warten lang,
+
+[928]
+# zeit: teil 2 0:43:32-0:43:38
+de: Mag er, ist mir um ihn nit bang. Ist mir verfallen mit Haut und Haar
+
+[929]
+# zeit: teil 2 0:43:42-0:43:45
+de: Und sicher wie lang schon keiner war.
+
+[930]
+sprecher: GLAUBE
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Halt da!
+
+[931]
+sprecher: TEUFEL
+# zeit: teil 2 0:43:45-0:43:49
+de: Muß hier vorbei.
+
+[932]
+sprecher: GLAUBE
+# zeit: teil 2 0:43:49-0:43:50
+de: Hie nit!
+
+[933]
+sprecher: TEUFEL
+# zeit: teil 2 0:43:50-0:43:55
+de: Ganz unbedingt, hab dort zu tun.
+
+[934]
+sprecher: GLAUBE
+# zeit: teil 2 0:43:55-0:43:58
+de: Hie ist kein Weg für deinesgleichen.
+
+[937]
+sprecher: TEUFEL
+# zeit: teil 2 0:43:58-0:44:06
+de: Ich hab zu warten dort an der Tür In Amtsgeschäften, damit ich einen
+
+[938]
+# zeit: teil 2 0:44:06-0:44:11
+de: Der dort herauskommt dann mit mir Eines gewissen Weges führ.
+
+[939]
+sprecher: GLAUBE
+# zeit: teil 2 0:44:11-0:44:12
+de: Ich führe Zwiesprach nit mit dir.
+
+[941]
+sprecher: WERKE
+# zeit: teil 2 0:44:12-0:44:14
+de: Hie ist kein Weg für dich.
+
+[942]
+sprecher: TEUFEL
+# zeit: teil 2 0:44:21-0:44:22
+de: Geschrei! Gespiel! Belästigung!
+
+[943]
+sprecher: WERKE
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Kein Weg!
+
+[944]
+sprecher: TEUFEL
+# zeit: teil 2 0:44:23-0:44:30
+de: Kein Weg! Kein Weg! Ist hier kein Weg? Kein Boden? Nichts worauf mein Fuß
+
+[945]
+# zeit: teil 2 0:44:30-0:44:39
+de: Mag stehen, hüpfen, springen! Nein? Hier wird sogleich ein Weg mir sein!
+
+[946]
+sprecher: GLAUBE
+# zeit: teil 2 0:44:40-0:44:43
+de: Willst dus mit deinen Fäusten richten Und stören unser fromm Gebet?
+
+[947]
+# zeit: teil 2 0:44:44-0:44:49
+de: Sieh, wer zu unsrer Hilf dasteht!
+
+[948]
+sprecher: TEUFEL
+# zeit: teil 2 0:45:01-0:45:05
+de: Sind die Gesellen auch im Spiel Und wissen bessres nit zu schaffen
+
+[949]
+# zeit: teil 2 0:45:05-0:45:11
+de: Als hier zu lümmeln und zu gaffen So abends spät, wie morgens früh,
+
+[950]
+# PRÜFEN: nicht erkannt, vermutlich trotzdem gesprochen
+de: Wenn andre Leut mit saurer Müh Nachgehen ihren Amtsgeschäften
+
+[951]
+# zeit: teil 2 0:45:18-0:45:20
+de: Mit schuldigem Eifer und besten Kräften!
+
+[956]
+# zeit: teil 2 0:45:20-0:46:13
+# GEKÜRZT (prüfen), gestrichen: Ungläubig als ein finstrer Heide, In Wort
+de: und Taten frech vermessen
+
+[957]
+# zeit: teil 2 0:46:13-0:46:16
+de: Und seines Gottes so vergessen Wie nicht das Tier auf seiner Weide,
+
+[958]
+# zeit: teil 2 0:46:17-0:46:21
+de: Witwen und Waisen Gutsverprasser, Ein Unterdrücker, Neider, Hasser!
+
+[959]
+# zeit: teil 2 0:46:23-0:46:29
+de: Mir fehlen, ihn zu malen, die Wort! Und diesen will man mir verwehren,
+
+[960]
+# zeit: teil 2 0:46:29-0:46:38
+de: Daß ich ihm auf die Kappen geh Ihm jählings das Genick umdreh,
+
+[961]
+# zeit: teil 2 0:46:39-0:46:45
+de: Ihm zuschrei: Duck dich, Fleisch, und stirb! Und seine Seel für uns erwirb.
+
+[962]
+# zeit: teil 2 0:46:46-0:46:48
+# GEKÜRZT (prüfen), gestrichen: mit kaltem Blut Und bangt euch nit vor meiner Wut
+de: Verharrt ihr drauf
+
+[966]
+sprecher: GLAUBE
+# zeit: teil 2 0:46:58-0:47:11
+de: Gott hat geworfen in die Schal, Sein Opfertod und Marterqual
+
+[967]
+# zeit: teil 2 0:47:11-0:47:18
+de: Und Jedermannes Schuldigkeit Vorausbezahlt in Ewigkeit.
+
+[968]
+sprecher: TEUFEL
+# zeit: teil 2 0:47:21-0:47:29
+de: Seit wann? seit wo? wie geht das zu? Geschiehet das in einem Nu?
+
+[969]
+# zeit: teil 2 0:47:29-0:47:41
+de: Wenn eins sein Leben brav sich regt Und nur auf uns sein Tun anlegt,
+
+[970]
+# zeit: teil 2 0:47:41-0:47:48
+de: Recht weislich, fest und wohlbedacht Recht Stein auf Stein und Tag auf Nacht
+
+[971]
+# zeit: teil 2 0:47:49-0:47:52
+de: Wird solch ein wohlbeständig Ding In einem Augenzwinkern neu?
+
+[972]
+# zeit: teil 2 0:47:55-0:47:56
+de: Schmeißt ihr das um mit einem Wink?
+
+[973]
+sprecher: GLAUBE
+# zeit: teil 2 0:47:58-0:48:05
+de: Ja solches wirkt die tiefe Reu, Die hat eine lohende Feuerskraft,
+
+[974]
+# zeit: teil 2 0:48:05-0:48:09
+de: Da sie von Grund die Seel umschafft.
+
+[975]
+sprecher: TEUFEL
+# zeit: teil 2 0:48:20-0:48:20
+de: Ha! Weiberred und Gaukelei! Wasch mir den Pelz und mach ihn nit naß!
+
+[976]
+# zeit: teil 2 0:48:20-0:48:20
+# GEKÜRZT (prüfen), gestrichen: Ein Wischiwasch! Salbaderei! Zum Speien ich
+de: dergleichen haß!
+
+[977]
+# zeit: teil 2 0:48:21-0:48:27
+de: Beweis! Gib eine einzig Red, Die vor Gericht zu Recht besteht!
+
+[978]
+sprecher: GLAUBE
+# zeit: teil 2 0:48:27-0:48:32
+de: Vor dem Gericht, vor das er tritt, Bestehen deine Rechte nit,
+
+[979]
+# zeit: teil 2 0:48:32-0:48:38
+de: Die sind auf Schein und Trug gestellt Auf Hie und Nun und diese Welt,
+
+[980]
+# zeit: teil 2 0:48:39-0:48:44
+de: Die ist gefangen in der Zeit Und bleibt in solchen Schranken stocken,
+
+[982]
+sprecher: TEUFEL
+# zeit: teil 2 0:48:45-0:48:45
+# GEKÜRZT (prüfen), gestrichen: Ich geb es auf, ich kehr mich um,
+de: Ich laß ihn, füttert ihn euch aus,
+
+[983]
+# zeit: teil 2 0:49:04-0:49:08
+de: Mich ekelts hier, ich geh nach Haus.
+
+[984]
+# zeit: teil 2 0:49:08-0:49:15
+de: Ein schöner Fall, ganz sonnenklar Und in der Suppe doch ein Haar!
+
+[985]
+# zeit: teil 2 0:49:15-0:49:23
+# GEKÜRZT (prüfen), gestrichen: Tret arglos her, vergnügt im
+de: Sinn Und mein, zu melden mich als Erben.
+
+[986]
+# zeit: teil 2 0:49:25-0:49:32
+de: Ja Vetter, ja, da liegen die Scherben! »Hie ist kein Weg, hie ist kein Weg!«
+
+[987]
+# zeit: teil 2 0:49:42-0:49:44
+de: Ah! Weiber! Fastensupp und Schläg, Das ist wie ich sie halten tät!
+
+[988]
+# zeit: teil 2 0:49:44-0:49:52
+de: Ein Anspruch der zurecht besteht Vor Türken, Mohren und Chinesen,
+
+[989]
+# zeit: teil 2 0:49:53-0:49:58
+# GEKÜRZT (prüfen), gestrichen: Bläst mir ihn weg! »Hie führt
+de: Ff! Da ist Anspruch und Recht gewesen! kein Weg!«
+
+[990]
+# zeit: teil 2 0:50:01-0:50:06
+de: Ich wollt, daß er im Feuer läg. Und kommt in einem weißen Hemd
+
+[991]
+# zeit: teil 2 0:50:16-0:50:18
+de: Erzheuchlerisch und ganz verschämt. Die Welt ist dumm, gemein und schlecht
+
+[992]
+# zeit: teil 2 0:50:20-0:50:25
+de: Und geht Gewalt allzeit vor Recht, Ist einer redlich treu und klug,
+
+[993]
+# zeit: teil 2 0:50:25-0:50:28
+de: Ihn meistern Arglist und Betrug.
+
+[994]
+sprecher: WERKE
+# zeit: teil 2 0:50:36-0:50:41
+de: Fühl ich nit kommen Jedermann? Er ist es, ja, und tritt herbei,
+
+[995]
+# zeit: teil 2 0:50:42-0:50:49
+de: Mir ahnte wohl, daß er es sei. Er hat seinem Herrn getan genug
+
+[996]
+# zeit: teil 2 0:50:50-0:50:55
+de: Des fühl ich an meinen Gliedern all, Die Kraft zu einem hohen Flug!
+
+[997]
+sprecher: JEDERMANN
+# zeit: teil 2 0:50:58-0:51:05
+de: Nun gebet mir treulich eure Händ, Ich hab empfangen das Sakrament.
+
+[998]
+# zeit: teil 2 0:51:07-0:51:12
+de: Gesegnet sei, der mich das hieß tun Und also guten Rat mir sprach.
+
+[999]
+# zeit: teil 2 0:51:14-0:51:19
+de: Nun seid bedankt, daß ihr auf mich, Geharret habet sorglich
+
+[1000]
+# zeit: teil 2 0:51:19-0:51:25
+de: Mit andächtigem Beten. Und nun laß uns die Reis antreten.
+
+[1001]
+# zeit: teil 2 0:51:28-0:51:34
+de: Leg jeder die Hand an diesen Stab Und folge mir zu meinem Grab.
+
+[1002]
+sprecher: WERKE
+# zeit: teil 2 0:51:35-0:51:42
+de: Ich heb vom Stab nit meine Händ, Zuvor die Reis kam an ihr End.
+
+[1003]
+sprecher: GLAUBE
+# zeit: teil 2 0:51:43-0:51:48
+de: Ich steh bei dir, so wie ich eh Stand hielt bei Judas Makkabee!
+
+[1004]
+sprecher: JEDERMANN
+# zeit: teil 2 0:51:49-0:51:57
+de: Nun muß ich ins Grab, das ist schwarz wie die Nacht, Erbarm dich meiner in deiner Allmacht.
+
+[1005]
+sprecher: GLAUBE
+# zeit: teil 2 0:51:58-0:52:02
+de: Ich steh dir nah und seh dich an.
+
+[1006]
+sprecher: WERKE
+# zeit: teil 2 0:52:02-0:52:06
+de: Und ich geh mit, mein Jedermann.
+
+[1007]
+sprecher: JEDERMANN
+# zeit: teil 2 0:52:12-0:52:17
+de: O Herr und Heiland steh mir bei Zu Gott ich um Erbarmen schrei.
+
+[1008]
+sprecher: WERKE
+# zeit: teil 2 0:52:17-0:52:25
+de: Herr laß das Ende sanft uns sein, Wir gehen in deine Freuden ein.
+
+[1009]
+sprecher: JEDERMANN
+# zeit: teil 2 0:52:37-0:52:42
+de: Wie du mich hast zurückgekauft, So wahre jetzt der Seele mein,
+
+[1010]
+# zeit: teil 2 0:52:42-0:52:48
+de: Daß sie nit mög verloren sein Und daß sie am jüngsten Tag auffahr
+
+[1011]
+# zeit: teil 2 0:52:48-0:52:50
+de: Zu dir mit der geretteten Schar.
+
+[1012]
+sprecher: GLAUBE
+# zeit: teil 2 0:53:11-0:53:13
+de: Nun hat er vollendet das Menschenlos, Tritt vor den Richter nackt und bloß
+
+[1013]
+# zeit: teil 2 0:53:14-0:53:20
+de: Und seine Werke allein, Die werden ihm Beistand und Fürsprech sein.
+
+[1014]
+# zeit: teil 2 0:53:20-0:53:30
+# GEKÜRZT (prüfen), gestrichen: Daß ich der Engel Stimmen
+de: Heil ihm, mich dünkt es ist an dem, vernehm,
+
+[1015]
+# zeit: teil 2 0:53:30-0:53:37
+de: Wie sie in ihren himmlischen Reihen Die arme Seele lassen ein.
